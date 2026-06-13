@@ -1,0 +1,1001 @@
+Producto,Categoria,Cantidad,Precio_Venta,Costo_Producto,Region,Vendedor,Fecha_Compra,Cliente,Visitas_Sitio
+Webcam,Accesorios,3,576,467,Medellin,Carlos,2023-05-11,Cliente_1,1486
+Memoria USB,Accesorios,5,310,274,Medellin,Carlos,2023-02-27,Cliente_2,1895
+Mouse,Tecnologia,7,240,125,Cartagena,Carlos,2023-06-21,Cliente_3,1458
+Disco SSD,Accesorios,10,528,368,Barranquilla,Juan,2023-04-02,Cliente_4,1311
+Monitor,Accesorios,13,93,55,Barranquilla,Ana,2023-04-16,Cliente_5,1752
+Monitor,Almacenamiento,18,280,89,Bogota,Pedro,2023-05-09,Cliente_6,663
+Monitor,Tecnologia,8,387,195,Cartagena,Pedro,2023-04-09,Cliente_7,391
+Monitor,Accesorios,12,198,78,Cartagena,Pedro,2023-11-10,Cliente_8,1169
+Disco SSD,Almacenamiento,8,285,111,Barranquilla,Ana,2023-12-27,Cliente_9,1827
+Laptop,Accesorios,3,570,456,Medellin,Carlos,2023-09-18,Cliente_10,1625
+Disco SSD,Accesorios,4,317,235,Medellin,Carlos,2023-08-16,Cliente_11,154
+Impresora,Tecnologia,5,426,295,Barranquilla,Pedro,2023-11-19,Cliente_12,1021
+Audifonos,Almacenamiento,4,273,262,Cartagena,Pedro,2023-02-06,Cliente_13,1486
+Webcam,Accesorios,19,574,385,Cartagena,Carlos,2023-05-02,Cliente_14,2379
+Memoria USB,Tecnologia,11,221,48,Bogota,Maria,2023-06-05,Cliente_15,1614
+Disco SSD,Almacenamiento,16,494,361,Cartagena,Carlos,2023-03-12,Cliente_16,2845
+Memoria USB,Almacenamiento,13,274,105,Barranquilla,Pedro,2023-05-27,Cliente_17,2420
+Webcam,Tecnologia,14,445,260,Cali,Juan,2023-11-26,Cliente_18,1122
+Monitor,Accesorios,1,177,22,Cali,Maria,2023-08-06,Cliente_19,2948
+Mouse,Almacenamiento,13,396,379,Medellin,Pedro,2023-07-04,Cliente_20,1233
+Audifonos,Tecnologia,8,439,381,Bogota,Ana,2023-12-25,Cliente_21,638
+Monitor,Almacenamiento,12,259,106,Cartagena,Ana,2023-03-11,Cliente_22,424
+Laptop,Almacenamiento,7,254,126,Bogota,Carlos,2023-05-15,Cliente_23,2096
+Tablet,Accesorios,17,262,78,Barranquilla,Carlos,2023-03-01,Cliente_24,447
+Mouse,Accesorios,10,198,129,Medellin,Carlos,2023-07-22,Cliente_25,1233
+Audifonos,Accesorios,8,378,232,Bogota,Maria,2023-10-11,Cliente_26,2737
+Laptop,Almacenamiento,3,598,407,Cartagena,Pedro,2023-06-04,Cliente_27,668
+Teclado,Tecnologia,20,480,338,Bogota,Ana,2023-11-24,Cliente_28,1715
+Mouse,Tecnologia,5,390,269,Barranquilla,Pedro,2023-02-03,Cliente_29,2876
+Audifonos,Tecnologia,7,338,301,Medellin,Juan,2023-08-11,Cliente_30,1348
+Memoria USB,Almacenamiento,10,261,209,Cali,Juan,2023-11-15,Cliente_31,678
+Audifonos,Tecnologia,5,697,500,Cali,Maria,2023-01-07,Cliente_32,1029
+Impresora,Tecnologia,2,460,329,Cali,Pedro,2023-03-12,Cliente_33,2672
+Webcam,Tecnologia,20,202,188,Cartagena,Ana,2023-09-10,Cliente_34,173
+Disco SSD,Almacenamiento,13,425,357,Medellin,Pedro,2023-11-24,Cliente_35,2332
+Tablet,Accesorios,10,173,97,Cartagena,Pedro,2023-10-25,Cliente_36,302
+Audifonos,Almacenamiento,9,458,397,Cartagena,Carlos,2023-11-08,Cliente_37,1661
+Impresora,Tecnologia,16,311,261,Medellin,Maria,2023-06-03,Cliente_38,1125
+Impresora,Accesorios,1,481,410,Bogota,Pedro,2023-10-04,Cliente_39,2938
+Webcam,Accesorios,4,446,359,Medellin,Pedro,2023-09-05,Cliente_40,582
+Tablet,Accesorios,18,259,110,Cartagena,Carlos,2023-07-10,Cliente_41,2280
+Disco SSD,Accesorios,19,149,112,Cartagena,Juan,2023-12-17,Cliente_42,2610
+Tablet,Accesorios,20,151,94,Medellin,Maria,2023-06-21,Cliente_43,2973
+Tablet,Tecnologia,6,218,191,Cali,Carlos,2023-08-07,Cliente_44,1003
+Disco SSD,Almacenamiento,14,596,469,Cartagena,Carlos,2023-06-15,Cliente_45,1589
+Memoria USB,Almacenamiento,13,309,191,Medellin,Carlos,2023-10-26,Cliente_46,1322
+Monitor,Almacenamiento,1,440,383,Cali,Juan,2023-04-02,Cliente_47,888
+Memoria USB,Accesorios,10,150,34,Medellin,Maria,2023-11-17,Cliente_48,1045
+Webcam,Almacenamiento,17,404,206,Medellin,Ana,2023-02-10,Cliente_49,354
+Monitor,Tecnologia,20,224,149,Medellin,Juan,2023-03-11,Cliente_50,2520
+Mouse,Accesorios,9,546,446,Cartagena,Pedro,2023-10-28,Cliente_51,1601
+Memoria USB,Accesorios,11,201,73,Barranquilla,Ana,2023-05-13,Cliente_52,1823
+Disco SSD,Accesorios,1,489,390,Cali,Juan,2023-10-12,Cliente_53,2433
+Mouse,Almacenamiento,15,426,388,Bogota,Maria,2023-10-06,Cliente_54,803
+Audifonos,Accesorios,19,289,112,Cartagena,Ana,2023-07-28,Cliente_55,2089
+Laptop,Tecnologia,4,406,230,Barranquilla,Pedro,2023-09-16,Cliente_56,123
+Mouse,Tecnologia,9,557,463,Cartagena,Pedro,2023-03-27,Cliente_57,2176
+Tablet,Almacenamiento,19,187,43,Bogota,Juan,2023-04-23,Cliente_58,2430
+Memoria USB,Almacenamiento,2,422,323,Cali,Maria,2023-12-26,Cliente_59,2415
+Webcam,Accesorios,3,367,187,Medellin,Carlos,2023-05-26,Cliente_60,1610
+Audifonos,Almacenamiento,20,455,415,Medellin,Ana,2023-03-25,Cliente_61,1648
+Webcam,Accesorios,1,383,195,Cartagena,Ana,2023-08-08,Cliente_62,2472
+Disco SSD,Tecnologia,12,397,352,Medellin,Ana,2023-03-13,Cliente_63,1310
+Webcam,Tecnologia,5,437,375,Barranquilla,Ana,2023-07-22,Cliente_64,1095
+Impresora,Almacenamiento,9,483,401,Cali,Ana,2023-03-01,Cliente_65,1538
+Impresora,Almacenamiento,18,468,358,Bogota,Pedro,2023-04-07,Cliente_66,2138
+Teclado,Almacenamiento,3,166,50,Cali,Maria,2023-02-23,Cliente_67,1974
+Memoria USB,Almacenamiento,5,282,271,Cartagena,Juan,2023-01-16,Cliente_68,1594
+Webcam,Almacenamiento,15,248,142,Medellin,Maria,2023-08-10,Cliente_69,495
+Memoria USB,Tecnologia,19,392,360,Medellin,Carlos,2023-05-15,Cliente_70,543
+Impresora,Almacenamiento,12,511,449,Cali,Juan,2023-04-09,Cliente_71,418
+Monitor,Accesorios,4,296,235,Medellin,Pedro,2023-02-09,Cliente_72,2322
+Monitor,Almacenamiento,10,486,401,Medellin,Juan,2023-08-26,Cliente_73,184
+Impresora,Almacenamiento,13,300,103,Medellin,Carlos,2023-09-13,Cliente_74,2016
+Tablet,Accesorios,5,265,182,Bogota,Maria,2023-02-07,Cliente_75,1658
+Memoria USB,Almacenamiento,4,91,37,Barranquilla,Ana,2023-10-04,Cliente_76,1384
+Monitor,Accesorios,9,599,420,Cali,Ana,2023-10-01,Cliente_77,125
+Tablet,Almacenamiento,2,568,477,Cali,Juan,2023-06-02,Cliente_78,2928
+Memoria USB,Tecnologia,18,424,414,Barranquilla,Maria,2023-02-11,Cliente_79,2240
+Mouse,Tecnologia,5,352,277,Medellin,Ana,2023-07-26,Cliente_80,414
+Webcam,Tecnologia,15,396,372,Barranquilla,Juan,2023-11-26,Cliente_81,1766
+Tablet,Accesorios,19,275,233,Cartagena,Ana,2023-05-19,Cliente_82,2115
+Audifonos,Accesorios,14,224,152,Medellin,Pedro,2023-10-23,Cliente_83,1354
+Disco SSD,Accesorios,14,301,264,Medellin,Carlos,2023-10-13,Cliente_84,2653
+Disco SSD,Almacenamiento,7,304,286,Bogota,Ana,2023-12-04,Cliente_85,1738
+Monitor,Tecnologia,10,645,471,Bogota,Carlos,2023-04-16,Cliente_86,282
+Impresora,Tecnologia,11,247,58,Medellin,Carlos,2023-11-10,Cliente_87,2950
+Tablet,Almacenamiento,4,278,237,Barranquilla,Juan,2023-04-04,Cliente_88,1731
+Webcam,Accesorios,9,552,455,Cali,Maria,2023-11-20,Cliente_89,2622
+Tablet,Almacenamiento,8,228,181,Cali,Ana,2023-02-17,Cliente_90,2230
+Monitor,Accesorios,13,445,329,Barranquilla,Carlos,2023-01-03,Cliente_91,2881
+Impresora,Tecnologia,8,138,22,Cartagena,Juan,2023-06-11,Cliente_92,2300
+Mouse,Accesorios,2,519,439,Bogota,Maria,2023-08-16,Cliente_93,2347
+Memoria USB,Accesorios,13,450,350,Bogota,Carlos,2023-02-12,Cliente_94,1892
+Monitor,Accesorios,2,221,109,Cali,Pedro,2023-03-23,Cliente_95,2637
+Laptop,Almacenamiento,8,414,353,Cartagena,Juan,2023-10-17,Cliente_96,841
+Webcam,Tecnologia,13,487,403,Cartagena,Maria,2023-12-19,Cliente_97,1115
+Mouse,Almacenamiento,20,103,52,Cartagena,Carlos,2023-07-06,Cliente_98,582
+Laptop,Tecnologia,13,71,50,Medellin,Maria,2023-01-06,Cliente_99,1719
+Teclado,Almacenamiento,8,384,253,Cali,Juan,2023-08-28,Cliente_100,228
+Teclado,Accesorios,18,434,424,Medellin,Ana,2023-02-22,Cliente_101,1968
+Mouse,Accesorios,18,220,127,Barranquilla,Pedro,2023-05-05,Cliente_102,1505
+Impresora,Almacenamiento,13,517,350,Medellin,Maria,2023-06-25,Cliente_103,201
+Webcam,Accesorios,3,450,319,Bogota,Juan,2023-01-17,Cliente_104,2653
+Teclado,Accesorios,9,423,244,Bogota,Maria,2023-05-22,Cliente_105,2369
+Laptop,Tecnologia,18,397,275,Medellin,Maria,2023-11-09,Cliente_106,439
+Teclado,Accesorios,12,193,74,Barranquilla,Carlos,2023-06-15,Cliente_107,540
+Teclado,Almacenamiento,15,278,181,Cali,Carlos,2023-03-16,Cliente_108,2759
+Impresora,Accesorios,12,558,495,Medellin,Juan,2023-08-14,Cliente_109,1786
+Monitor,Almacenamiento,15,60,43,Medellin,Juan,2023-11-03,Cliente_110,854
+Mouse,Almacenamiento,18,174,46,Medellin,Maria,2023-08-10,Cliente_111,2762
+Monitor,Tecnologia,14,488,374,Barranquilla,Ana,2023-02-24,Cliente_112,388
+Disco SSD,Accesorios,14,252,200,Medellin,Pedro,2023-05-16,Cliente_113,2664
+Laptop,Almacenamiento,2,389,246,Bogota,Carlos,2023-05-19,Cliente_114,508
+Tablet,Tecnologia,5,618,460,Medellin,Juan,2023-12-21,Cliente_115,2820
+Teclado,Tecnologia,16,300,202,Medellin,Ana,2023-11-26,Cliente_116,806
+Teclado,Almacenamiento,9,134,77,Cali,Juan,2023-09-25,Cliente_117,1086
+Audifonos,Almacenamiento,8,511,353,Cali,Ana,2023-07-13,Cliente_118,276
+Disco SSD,Almacenamiento,14,316,174,Medellin,Ana,2023-02-02,Cliente_119,509
+Audifonos,Almacenamiento,17,205,105,Barranquilla,Carlos,2023-03-20,Cliente_120,2850
+Laptop,Accesorios,12,61,30,Bogota,Carlos,2023-05-28,Cliente_121,2737
+Webcam,Almacenamiento,17,151,41,Medellin,Carlos,2023-09-05,Cliente_122,2428
+Tablet,Almacenamiento,14,450,316,Cali,Ana,2023-12-01,Cliente_123,2138
+Teclado,Almacenamiento,19,366,223,Cartagena,Juan,2023-12-19,Cliente_124,445
+Teclado,Accesorios,16,512,313,Cartagena,Juan,2023-06-05,Cliente_125,1486
+Audifonos,Almacenamiento,15,244,234,Cartagena,Maria,2023-12-21,Cliente_126,958
+Memoria USB,Accesorios,13,400,267,Bogota,Pedro,2023-04-07,Cliente_127,866
+Impresora,Almacenamiento,11,340,171,Barranquilla,Pedro,2023-01-10,Cliente_128,893
+Laptop,Accesorios,6,540,345,Cartagena,Pedro,2023-07-06,Cliente_129,1719
+Impresora,Tecnologia,7,311,171,Cali,Pedro,2023-09-19,Cliente_130,2936
+Disco SSD,Accesorios,4,422,233,Cali,Carlos,2023-09-14,Cliente_131,295
+Laptop,Accesorios,13,349,259,Bogota,Carlos,2023-01-20,Cliente_132,1245
+Tablet,Almacenamiento,1,332,259,Medellin,Carlos,2023-06-16,Cliente_133,1310
+Teclado,Tecnologia,11,104,87,Barranquilla,Ana,2023-08-27,Cliente_134,175
+Webcam,Tecnologia,7,324,166,Medellin,Maria,2023-11-05,Cliente_135,2312
+Tablet,Tecnologia,13,242,49,Cartagena,Pedro,2023-08-25,Cliente_136,1547
+Audifonos,Accesorios,19,221,86,Cartagena,Carlos,2023-09-27,Cliente_137,2222
+Mouse,Accesorios,19,348,320,Cartagena,Juan,2023-12-25,Cliente_138,2403
+Mouse,Tecnologia,1,194,164,Bogota,Juan,2023-12-25,Cliente_139,1319
+Mouse,Almacenamiento,8,90,42,Barranquilla,Juan,2023-02-10,Cliente_140,904
+Memoria USB,Almacenamiento,5,456,272,Cartagena,Ana,2023-08-23,Cliente_141,1348
+Teclado,Tecnologia,7,403,331,Barranquilla,Carlos,2023-10-10,Cliente_142,2711
+Monitor,Almacenamiento,13,495,408,Medellin,Ana,2023-01-14,Cliente_143,747
+Laptop,Tecnologia,15,338,162,Cartagena,Maria,2023-04-10,Cliente_144,2690
+Impresora,Almacenamiento,6,550,478,Bogota,Carlos,2023-09-21,Cliente_145,2175
+Teclado,Tecnologia,1,291,140,Bogota,Ana,2023-06-23,Cliente_146,635
+Memoria USB,Accesorios,16,491,462,Bogota,Pedro,2023-12-15,Cliente_147,2560
+Audifonos,Accesorios,14,551,420,Cartagena,Maria,2023-05-04,Cliente_148,526
+Disco SSD,Tecnologia,16,503,408,Cartagena,Maria,2023-01-08,Cliente_149,262
+Disco SSD,Tecnologia,16,352,263,Barranquilla,Carlos,2023-12-24,Cliente_150,2706
+Tablet,Tecnologia,13,255,82,Cartagena,Maria,2023-01-03,Cliente_151,922
+Laptop,Accesorios,17,376,178,Cali,Carlos,2023-02-05,Cliente_152,2489
+Monitor,Accesorios,19,340,250,Cartagena,Carlos,2023-09-28,Cliente_153,1765
+Mouse,Almacenamiento,12,422,357,Cali,Carlos,2023-06-09,Cliente_154,1096
+Mouse,Accesorios,4,382,214,Cartagena,Ana,2023-12-09,Cliente_155,1856
+Monitor,Accesorios,14,342,291,Cali,Maria,2023-05-16,Cliente_156,1883
+Mouse,Almacenamiento,8,437,413,Bogota,Pedro,2023-07-07,Cliente_157,1511
+Disco SSD,Accesorios,2,247,118,Bogota,Maria,2023-04-11,Cliente_158,569
+Webcam,Tecnologia,8,307,279,Cali,Ana,2023-01-05,Cliente_159,1681
+Tablet,Accesorios,18,68,20,Barranquilla,Maria,2023-09-14,Cliente_160,988
+Monitor,Tecnologia,15,585,496,Cali,Ana,2023-08-14,Cliente_161,386
+Tablet,Accesorios,11,121,57,Bogota,Carlos,2023-12-12,Cliente_162,603
+Monitor,Accesorios,9,182,43,Cartagena,Juan,2023-04-12,Cliente_163,2533
+Webcam,Accesorios,7,335,157,Cartagena,Pedro,2023-09-27,Cliente_164,1432
+Laptop,Tecnologia,20,131,63,Barranquilla,Ana,2023-04-11,Cliente_165,1319
+Impresora,Tecnologia,5,324,190,Bogota,Maria,2023-09-06,Cliente_166,2132
+Mouse,Accesorios,8,414,291,Barranquilla,Maria,2023-11-25,Cliente_167,699
+Webcam,Almacenamiento,20,553,386,Cali,Ana,2023-06-09,Cliente_168,2749
+Memoria USB,Tecnologia,14,188,100,Medellin,Ana,2023-02-12,Cliente_169,1932
+Tablet,Accesorios,16,115,89,Cali,Juan,2023-01-01,Cliente_170,382
+Monitor,Tecnologia,2,46,32,Medellin,Carlos,2023-11-16,Cliente_171,771
+Teclado,Almacenamiento,11,446,318,Cali,Pedro,2023-08-04,Cliente_172,2608
+Webcam,Accesorios,3,267,231,Cali,Pedro,2023-02-10,Cliente_173,2114
+Memoria USB,Accesorios,11,229,88,Medellin,Juan,2023-04-13,Cliente_174,1322
+Audifonos,Tecnologia,20,309,292,Cartagena,Juan,2023-12-25,Cliente_175,2831
+Disco SSD,Accesorios,4,443,265,Cartagena,Pedro,2023-08-12,Cliente_176,1722
+Audifonos,Tecnologia,18,218,80,Cartagena,Juan,2023-06-11,Cliente_177,649
+Mouse,Almacenamiento,20,449,381,Medellin,Maria,2023-08-09,Cliente_178,1633
+Webcam,Tecnologia,1,353,342,Cartagena,Carlos,2023-11-06,Cliente_179,1211
+Memoria USB,Accesorios,10,270,240,Cartagena,Juan,2023-03-01,Cliente_180,1167
+Audifonos,Accesorios,17,374,184,Barranquilla,Maria,2023-06-25,Cliente_181,1796
+Impresora,Almacenamiento,12,549,376,Medellin,Pedro,2023-01-14,Cliente_182,2395
+Teclado,Accesorios,19,527,463,Cali,Carlos,2023-09-18,Cliente_183,934
+Memoria USB,Accesorios,18,464,306,Barranquilla,Pedro,2023-12-13,Cliente_184,186
+Tablet,Almacenamiento,17,474,280,Bogota,Pedro,2023-07-02,Cliente_185,1419
+Disco SSD,Almacenamiento,9,480,388,Medellin,Ana,2023-05-11,Cliente_186,2840
+Laptop,Almacenamiento,2,409,291,Medellin,Juan,2023-10-07,Cliente_187,1737
+Laptop,Tecnologia,20,609,499,Cali,Juan,2023-05-24,Cliente_188,928
+Audifonos,Almacenamiento,1,388,332,Cartagena,Ana,2023-01-17,Cliente_189,2758
+Audifonos,Tecnologia,10,244,225,Cali,Pedro,2023-07-17,Cliente_190,525
+Impresora,Tecnologia,3,304,272,Cali,Maria,2023-06-09,Cliente_191,2585
+Memoria USB,Almacenamiento,8,318,296,Barranquilla,Juan,2023-03-04,Cliente_192,650
+Tablet,Almacenamiento,2,389,341,Bogota,Juan,2023-09-11,Cliente_193,1800
+Mouse,Tecnologia,3,397,307,Medellin,Juan,2023-02-27,Cliente_194,2175
+Disco SSD,Tecnologia,15,264,95,Barranquilla,Pedro,2023-03-04,Cliente_195,1749
+Mouse,Almacenamiento,8,496,324,Bogota,Pedro,2023-03-01,Cliente_196,743
+Mouse,Accesorios,15,356,183,Barranquilla,Pedro,2023-10-09,Cliente_197,1265
+Teclado,Accesorios,5,220,134,Barranquilla,Pedro,2023-09-21,Cliente_198,2383
+Teclado,Accesorios,19,471,376,Medellin,Pedro,2023-04-28,Cliente_199,2887
+Webcam,Accesorios,6,223,101,Barranquilla,Ana,2023-08-09,Cliente_200,1872
+Audifonos,Almacenamiento,9,446,378,Bogota,Juan,2023-11-08,Cliente_201,1404
+Teclado,Accesorios,16,148,81,Bogota,Pedro,2023-04-26,Cliente_202,2157
+Mouse,Accesorios,20,310,231,Cartagena,Ana,2023-01-18,Cliente_203,725
+Memoria USB,Tecnologia,7,478,353,Medellin,Juan,2023-09-03,Cliente_204,810
+Monitor,Almacenamiento,11,119,109,Medellin,Carlos,2023-02-23,Cliente_205,1064
+Disco SSD,Tecnologia,20,485,289,Bogota,Carlos,2023-02-12,Cliente_206,1588
+Impresora,Accesorios,20,521,427,Cali,Ana,2023-12-17,Cliente_207,907
+Teclado,Accesorios,5,383,297,Medellin,Juan,2023-06-24,Cliente_208,492
+Laptop,Almacenamiento,13,396,252,Bogota,Carlos,2023-11-11,Cliente_209,1547
+Impresora,Tecnologia,12,515,399,Medellin,Pedro,2023-09-05,Cliente_210,213
+Webcam,Tecnologia,7,132,85,Bogota,Juan,2023-07-09,Cliente_211,384
+Memoria USB,Tecnologia,6,102,74,Cali,Ana,2023-10-02,Cliente_212,1825
+Impresora,Almacenamiento,12,186,174,Cali,Maria,2023-06-18,Cliente_213,1345
+Impresora,Almacenamiento,7,324,255,Bogota,Pedro,2023-05-24,Cliente_214,229
+Monitor,Almacenamiento,9,308,268,Medellin,Maria,2023-08-06,Cliente_215,2545
+Laptop,Tecnologia,16,487,289,Cali,Pedro,2023-06-26,Cliente_216,2673
+Memoria USB,Almacenamiento,15,270,253,Cartagena,Maria,2023-02-13,Cliente_217,2350
+Disco SSD,Tecnologia,11,606,483,Cali,Juan,2023-03-18,Cliente_218,2494
+Impresora,Almacenamiento,16,452,286,Bogota,Ana,2023-11-27,Cliente_219,2289
+Impresora,Tecnologia,2,533,338,Barranquilla,Maria,2023-11-13,Cliente_220,2917
+Memoria USB,Almacenamiento,8,415,389,Bogota,Juan,2023-10-22,Cliente_221,1091
+Mouse,Tecnologia,11,200,134,Cali,Maria,2023-06-14,Cliente_222,1230
+Mouse,Tecnologia,7,254,211,Bogota,Maria,2023-12-14,Cliente_223,1840
+Disco SSD,Accesorios,4,479,469,Medellin,Maria,2023-04-25,Cliente_224,2926
+Monitor,Tecnologia,7,246,203,Cali,Maria,2023-07-03,Cliente_225,1487
+Teclado,Almacenamiento,10,439,326,Barranquilla,Pedro,2023-03-21,Cliente_226,520
+Laptop,Almacenamiento,3,541,397,Bogota,Ana,2023-03-12,Cliente_227,164
+Webcam,Almacenamiento,18,351,178,Cartagena,Carlos,2023-02-24,Cliente_228,2964
+Impresora,Accesorios,3,416,248,Cali,Pedro,2023-10-18,Cliente_229,2212
+Laptop,Accesorios,12,526,412,Barranquilla,Maria,2023-07-05,Cliente_230,2012
+Tablet,Almacenamiento,2,514,466,Cartagena,Maria,2023-11-03,Cliente_231,2919
+Teclado,Tecnologia,7,481,281,Cali,Pedro,2023-12-05,Cliente_232,324
+Mouse,Almacenamiento,8,607,468,Bogota,Pedro,2023-01-27,Cliente_233,2184
+Disco SSD,Accesorios,3,264,95,Cartagena,Pedro,2023-04-24,Cliente_234,865
+Mouse,Accesorios,6,424,271,Bogota,Ana,2023-09-13,Cliente_235,1480
+Webcam,Accesorios,3,450,411,Cali,Juan,2023-09-14,Cliente_236,257
+Webcam,Accesorios,13,124,102,Barranquilla,Pedro,2023-11-24,Cliente_237,2127
+Memoria USB,Almacenamiento,11,536,337,Cali,Pedro,2023-08-26,Cliente_238,553
+Monitor,Accesorios,9,423,264,Bogota,Pedro,2023-01-02,Cliente_239,680
+Audifonos,Accesorios,12,375,182,Barranquilla,Ana,2023-11-28,Cliente_240,2132
+Audifonos,Tecnologia,4,212,166,Cali,Carlos,2023-10-15,Cliente_241,558
+Tablet,Almacenamiento,14,525,352,Barranquilla,Carlos,2023-08-15,Cliente_242,564
+Memoria USB,Tecnologia,10,183,56,Cartagena,Maria,2023-08-24,Cliente_243,615
+Disco SSD,Almacenamiento,6,483,407,Cartagena,Carlos,2023-07-06,Cliente_244,340
+Mouse,Almacenamiento,13,273,241,Bogota,Pedro,2023-03-18,Cliente_245,1419
+Laptop,Almacenamiento,16,358,207,Barranquilla,Ana,2023-09-17,Cliente_246,662
+Memoria USB,Almacenamiento,7,166,103,Barranquilla,Carlos,2023-08-18,Cliente_247,319
+Mouse,Accesorios,14,497,452,Barranquilla,Pedro,2023-04-23,Cliente_248,2433
+Memoria USB,Tecnologia,14,470,457,Barranquilla,Juan,2023-01-11,Cliente_249,1570
+Monitor,Tecnologia,5,468,357,Cartagena,Maria,2023-08-24,Cliente_250,1539
+Teclado,Almacenamiento,6,417,262,Medellin,Pedro,2023-09-17,Cliente_251,542
+Disco SSD,Tecnologia,10,584,398,Cartagena,Maria,2023-12-14,Cliente_252,2211
+Impresora,Tecnologia,5,232,58,Cartagena,Maria,2023-09-14,Cliente_253,1596
+Teclado,Accesorios,16,524,497,Bogota,Juan,2023-12-17,Cliente_254,2643
+Memoria USB,Almacenamiento,20,134,69,Cali,Maria,2023-10-15,Cliente_255,342
+Disco SSD,Tecnologia,8,292,279,Medellin,Maria,2023-03-28,Cliente_256,2403
+Monitor,Almacenamiento,8,480,367,Cartagena,Maria,2023-10-22,Cliente_257,2618
+Webcam,Accesorios,14,405,314,Barranquilla,Maria,2023-12-06,Cliente_258,2626
+Laptop,Accesorios,15,220,105,Cartagena,Maria,2023-06-18,Cliente_259,2110
+Webcam,Tecnologia,9,312,165,Medellin,Ana,2023-08-19,Cliente_260,2600
+Monitor,Almacenamiento,16,537,349,Cartagena,Maria,2023-11-23,Cliente_261,220
+Teclado,Almacenamiento,13,452,272,Barranquilla,Juan,2023-04-27,Cliente_262,720
+Audifonos,Almacenamiento,1,202,42,Cali,Ana,2023-02-20,Cliente_263,570
+Disco SSD,Almacenamiento,16,173,119,Barranquilla,Maria,2023-04-01,Cliente_264,2780
+Disco SSD,Almacenamiento,12,353,334,Cartagena,Carlos,2023-02-11,Cliente_265,342
+Teclado,Accesorios,12,560,476,Medellin,Pedro,2023-06-04,Cliente_266,2793
+Monitor,Almacenamiento,11,209,95,Bogota,Pedro,2023-10-20,Cliente_267,934
+Audifonos,Tecnologia,2,427,294,Barranquilla,Carlos,2023-12-13,Cliente_268,2517
+Audifonos,Tecnologia,15,368,353,Barranquilla,Ana,2023-06-16,Cliente_269,2616
+Impresora,Accesorios,13,219,124,Cartagena,Ana,2023-08-20,Cliente_270,2485
+Impresora,Accesorios,1,522,414,Barranquilla,Juan,2023-02-21,Cliente_271,1922
+Audifonos,Accesorios,5,324,250,Cali,Juan,2023-01-24,Cliente_272,1529
+Teclado,Almacenamiento,8,348,165,Medellin,Juan,2023-02-04,Cliente_273,2869
+Disco SSD,Almacenamiento,3,548,466,Barranquilla,Pedro,2023-05-09,Cliente_274,2186
+Impresora,Accesorios,10,44,32,Cali,Juan,2023-07-04,Cliente_275,1352
+Tablet,Accesorios,4,193,57,Cartagena,Juan,2023-12-10,Cliente_276,1140
+Mouse,Tecnologia,3,395,376,Bogota,Pedro,2023-07-26,Cliente_277,1709
+Teclado,Accesorios,14,312,290,Cali,Maria,2023-08-16,Cliente_278,1574
+Monitor,Tecnologia,5,458,435,Bogota,Ana,2023-06-17,Cliente_279,373
+Memoria USB,Almacenamiento,1,452,334,Cartagena,Maria,2023-05-06,Cliente_280,588
+Tablet,Almacenamiento,11,199,117,Cartagena,Maria,2023-10-22,Cliente_281,2211
+Mouse,Accesorios,6,500,364,Cartagena,Carlos,2023-11-26,Cliente_282,2250
+Audifonos,Almacenamiento,14,490,472,Cali,Carlos,2023-08-24,Cliente_283,1578
+Monitor,Almacenamiento,15,191,68,Medellin,Ana,2023-01-15,Cliente_284,2398
+Webcam,Accesorios,3,390,264,Bogota,Carlos,2023-09-13,Cliente_285,1433
+Tablet,Tecnologia,20,364,213,Cali,Pedro,2023-07-08,Cliente_286,1365
+Audifonos,Accesorios,2,200,188,Barranquilla,Juan,2023-03-17,Cliente_287,1653
+Memoria USB,Tecnologia,11,267,210,Barranquilla,Pedro,2023-12-23,Cliente_288,1198
+Memoria USB,Tecnologia,2,467,323,Medellin,Pedro,2023-06-05,Cliente_289,1827
+Impresora,Accesorios,5,288,162,Cali,Juan,2023-12-18,Cliente_290,2571
+Disco SSD,Almacenamiento,3,597,475,Cali,Pedro,2023-02-24,Cliente_291,1047
+Monitor,Almacenamiento,13,261,235,Bogota,Carlos,2023-10-07,Cliente_292,2301
+Disco SSD,Tecnologia,20,212,129,Barranquilla,Carlos,2023-05-02,Cliente_293,1637
+Impresora,Accesorios,3,324,171,Medellin,Juan,2023-04-20,Cliente_294,2157
+Teclado,Accesorios,11,162,74,Cartagena,Pedro,2023-04-07,Cliente_295,2235
+Tablet,Almacenamiento,18,334,308,Bogota,Ana,2023-01-19,Cliente_296,2324
+Disco SSD,Almacenamiento,1,284,248,Cartagena,Juan,2023-05-12,Cliente_297,2469
+Tablet,Almacenamiento,17,496,452,Bogota,Juan,2023-08-25,Cliente_298,1793
+Memoria USB,Almacenamiento,13,223,155,Bogota,Juan,2023-07-26,Cliente_299,160
+Tablet,Tecnologia,1,627,454,Cali,Ana,2023-12-28,Cliente_300,1739
+Impresora,Accesorios,19,287,119,Barranquilla,Juan,2023-02-04,Cliente_301,2912
+Webcam,Accesorios,6,490,375,Cali,Juan,2023-01-09,Cliente_302,2772
+Audifonos,Tecnologia,10,406,261,Bogota,Juan,2023-03-14,Cliente_303,2956
+Memoria USB,Accesorios,1,283,203,Cali,Pedro,2023-01-18,Cliente_304,1574
+Memoria USB,Almacenamiento,9,247,49,Medellin,Ana,2023-03-11,Cliente_305,2854
+Monitor,Accesorios,4,369,179,Barranquilla,Carlos,2023-10-16,Cliente_306,1607
+Monitor,Almacenamiento,10,475,433,Barranquilla,Pedro,2023-03-13,Cliente_307,1089
+Tablet,Tecnologia,3,370,349,Medellin,Juan,2023-06-27,Cliente_308,329
+Laptop,Almacenamiento,18,30,20,Cali,Juan,2023-07-19,Cliente_309,1259
+Webcam,Tecnologia,7,491,430,Bogota,Maria,2023-04-04,Cliente_310,1898
+Disco SSD,Almacenamiento,13,266,76,Cali,Pedro,2023-07-24,Cliente_311,2630
+Laptop,Accesorios,8,266,154,Medellin,Juan,2023-03-11,Cliente_312,353
+Disco SSD,Tecnologia,12,267,188,Cartagena,Carlos,2023-12-09,Cliente_313,2605
+Teclado,Tecnologia,8,560,425,Medellin,Carlos,2023-09-16,Cliente_314,2348
+Tablet,Tecnologia,3,327,255,Medellin,Juan,2023-03-18,Cliente_315,1612
+Laptop,Tecnologia,11,426,248,Medellin,Ana,2023-04-19,Cliente_316,2506
+Monitor,Tecnologia,2,274,236,Cartagena,Juan,2023-05-05,Cliente_317,744
+Tablet,Accesorios,13,511,337,Bogota,Carlos,2023-08-15,Cliente_318,919
+Memoria USB,Tecnologia,20,304,275,Medellin,Maria,2023-12-17,Cliente_319,239
+Disco SSD,Almacenamiento,19,247,137,Cartagena,Maria,2023-02-11,Cliente_320,2415
+Teclado,Tecnologia,9,330,314,Medellin,Maria,2023-04-08,Cliente_321,292
+Teclado,Almacenamiento,3,327,200,Medellin,Ana,2023-03-07,Cliente_322,2399
+Memoria USB,Accesorios,4,508,474,Bogota,Carlos,2023-03-02,Cliente_323,1710
+Mouse,Accesorios,20,224,64,Bogota,Maria,2023-06-03,Cliente_324,1081
+Mouse,Accesorios,19,461,298,Cartagena,Carlos,2023-02-24,Cliente_325,358
+Impresora,Accesorios,2,458,360,Cali,Juan,2023-08-02,Cliente_326,1987
+Mouse,Almacenamiento,10,404,297,Medellin,Carlos,2023-06-03,Cliente_327,1026
+Disco SSD,Almacenamiento,4,409,223,Barranquilla,Juan,2023-07-23,Cliente_328,2150
+Impresora,Tecnologia,16,383,283,Medellin,Pedro,2023-11-02,Cliente_329,146
+Impresora,Almacenamiento,3,39,26,Cali,Pedro,2023-03-03,Cliente_330,1477
+Laptop,Tecnologia,14,296,124,Cartagena,Pedro,2023-03-08,Cliente_331,1399
+Laptop,Accesorios,20,169,137,Cali,Pedro,2023-01-24,Cliente_332,2666
+Impresora,Almacenamiento,3,245,53,Cartagena,Carlos,2023-12-06,Cliente_333,2332
+Disco SSD,Tecnologia,4,185,125,Medellin,Juan,2023-10-10,Cliente_334,726
+Monitor,Almacenamiento,13,289,92,Cali,Carlos,2023-09-25,Cliente_335,1378
+Mouse,Accesorios,2,201,65,Cali,Maria,2023-04-17,Cliente_336,1552
+Webcam,Accesorios,10,417,309,Cali,Maria,2023-01-02,Cliente_337,813
+Mouse,Tecnologia,7,241,122,Barranquilla,Ana,2023-08-28,Cliente_338,1617
+Impresora,Almacenamiento,17,120,62,Medellin,Maria,2023-03-09,Cliente_339,416
+Memoria USB,Accesorios,1,547,400,Cartagena,Carlos,2023-03-19,Cliente_340,599
+Impresora,Tecnologia,17,499,406,Cali,Ana,2023-01-04,Cliente_341,2102
+Disco SSD,Tecnologia,13,154,85,Cartagena,Carlos,2023-04-26,Cliente_342,2831
+Monitor,Accesorios,9,172,31,Cali,Ana,2023-11-03,Cliente_343,128
+Webcam,Accesorios,4,639,463,Bogota,Juan,2023-05-24,Cliente_344,2038
+Memoria USB,Accesorios,16,455,263,Medellin,Pedro,2023-02-23,Cliente_345,1132
+Laptop,Almacenamiento,2,557,391,Barranquilla,Carlos,2023-02-02,Cliente_346,1735
+Mouse,Accesorios,4,168,135,Cartagena,Pedro,2023-02-18,Cliente_347,2610
+Mouse,Accesorios,2,362,236,Barranquilla,Juan,2023-02-16,Cliente_348,1175
+Tablet,Tecnologia,18,629,446,Cartagena,Juan,2023-07-23,Cliente_349,2010
+Memoria USB,Tecnologia,10,170,63,Medellin,Carlos,2023-07-25,Cliente_350,1398
+Teclado,Tecnologia,20,388,321,Cali,Carlos,2023-01-24,Cliente_351,868
+Laptop,Accesorios,20,184,122,Cali,Juan,2023-05-08,Cliente_352,2642
+Webcam,Tecnologia,20,315,166,Medellin,Carlos,2023-03-04,Cliente_353,1745
+Impresora,Almacenamiento,17,376,319,Cali,Juan,2023-09-16,Cliente_354,1556
+Monitor,Almacenamiento,10,415,274,Cali,Ana,2023-09-10,Cliente_355,2498
+Impresora,Tecnologia,1,325,277,Bogota,Maria,2023-11-22,Cliente_356,1589
+Disco SSD,Accesorios,16,179,75,Cali,Carlos,2023-12-02,Cliente_357,920
+Memoria USB,Accesorios,8,416,280,Cali,Juan,2023-06-21,Cliente_358,173
+Audifonos,Tecnologia,14,328,170,Cartagena,Juan,2023-11-08,Cliente_359,2706
+Tablet,Almacenamiento,20,167,130,Bogota,Juan,2023-07-01,Cliente_360,1269
+Impresora,Tecnologia,14,502,442,Barranquilla,Maria,2023-05-15,Cliente_361,173
+Audifonos,Tecnologia,20,428,242,Medellin,Juan,2023-11-04,Cliente_362,1447
+Memoria USB,Accesorios,6,154,104,Barranquilla,Maria,2023-10-27,Cliente_363,499
+Monitor,Accesorios,1,270,194,Bogota,Pedro,2023-09-24,Cliente_364,1766
+Monitor,Accesorios,12,229,46,Medellin,Ana,2023-04-07,Cliente_365,2178
+Disco SSD,Tecnologia,14,385,309,Bogota,Carlos,2023-01-04,Cliente_366,777
+Laptop,Almacenamiento,18,225,50,Bogota,Maria,2023-09-01,Cliente_367,1219
+Memoria USB,Tecnologia,15,546,454,Cali,Ana,2023-11-03,Cliente_368,2139
+Impresora,Almacenamiento,18,448,269,Barranquilla,Maria,2023-11-15,Cliente_369,1010
+Teclado,Almacenamiento,5,610,490,Cali,Maria,2023-06-15,Cliente_370,1296
+Tablet,Almacenamiento,11,498,309,Bogota,Juan,2023-01-05,Cliente_371,442
+Tablet,Tecnologia,6,631,472,Medellin,Carlos,2023-10-16,Cliente_372,1353
+Monitor,Tecnologia,5,565,387,Cali,Ana,2023-07-11,Cliente_373,2239
+Tablet,Almacenamiento,2,462,382,Cali,Pedro,2023-07-25,Cliente_374,2493
+Impresora,Accesorios,8,123,71,Cali,Pedro,2023-04-21,Cliente_375,1470
+Audifonos,Accesorios,10,581,400,Medellin,Ana,2023-11-07,Cliente_376,1267
+Monitor,Almacenamiento,1,341,164,Barranquilla,Maria,2023-06-14,Cliente_377,1975
+Tablet,Tecnologia,4,566,376,Bogota,Carlos,2023-04-01,Cliente_378,1109
+Teclado,Almacenamiento,6,124,78,Medellin,Pedro,2023-06-09,Cliente_379,979
+Teclado,Tecnologia,7,544,401,Bogota,Juan,2023-02-26,Cliente_380,1372
+Laptop,Accesorios,10,418,264,Medellin,Juan,2023-09-11,Cliente_381,2941
+Mouse,Tecnologia,13,316,166,Bogota,Ana,2023-02-26,Cliente_382,2688
+Impresora,Almacenamiento,13,216,48,Cartagena,Maria,2023-01-26,Cliente_383,1480
+Tablet,Tecnologia,4,89,76,Cali,Carlos,2023-08-04,Cliente_384,1400
+Audifonos,Almacenamiento,13,286,225,Bogota,Pedro,2023-04-23,Cliente_385,1526
+Monitor,Almacenamiento,5,234,49,Bogota,Maria,2023-05-27,Cliente_386,998
+Laptop,Accesorios,7,233,88,Barranquilla,Maria,2023-12-17,Cliente_387,2491
+Webcam,Tecnologia,11,418,228,Bogota,Ana,2023-01-12,Cliente_388,1568
+Disco SSD,Tecnologia,6,229,54,Barranquilla,Pedro,2023-02-24,Cliente_389,441
+Tablet,Tecnologia,12,192,162,Cali,Pedro,2023-07-22,Cliente_390,277
+Webcam,Tecnologia,3,365,281,Barranquilla,Pedro,2023-07-28,Cliente_391,3000
+Laptop,Accesorios,3,518,350,Cartagena,Ana,2023-03-05,Cliente_392,1728
+Disco SSD,Almacenamiento,18,517,453,Medellin,Pedro,2023-02-04,Cliente_393,747
+Impresora,Accesorios,18,310,204,Medellin,Ana,2023-01-12,Cliente_394,930
+Laptop,Accesorios,18,227,102,Medellin,Pedro,2023-07-20,Cliente_395,2063
+Memoria USB,Almacenamiento,3,324,197,Cali,Ana,2023-01-09,Cliente_396,263
+Memoria USB,Almacenamiento,8,297,173,Barranquilla,Pedro,2023-02-12,Cliente_397,2509
+Webcam,Almacenamiento,18,83,69,Cartagena,Juan,2023-11-17,Cliente_398,1422
+Monitor,Almacenamiento,7,198,56,Bogota,Pedro,2023-06-22,Cliente_399,2585
+Audifonos,Accesorios,13,471,354,Barranquilla,Maria,2023-11-20,Cliente_400,1459
+Mouse,Almacenamiento,14,427,254,Cali,Maria,2023-10-08,Cliente_401,2844
+Mouse,Almacenamiento,3,456,357,Cartagena,Ana,2023-04-05,Cliente_402,1976
+Webcam,Almacenamiento,2,196,29,Cali,Carlos,2023-04-01,Cliente_403,541
+Memoria USB,Accesorios,9,160,138,Medellin,Ana,2023-11-11,Cliente_404,819
+Mouse,Accesorios,14,308,272,Bogota,Ana,2023-11-01,Cliente_405,662
+Impresora,Tecnologia,9,343,296,Cali,Pedro,2023-01-27,Cliente_406,2397
+Teclado,Tecnologia,10,42,30,Barranquilla,Maria,2023-01-06,Cliente_407,1631
+Tablet,Accesorios,20,250,80,Bogota,Carlos,2023-08-15,Cliente_408,323
+Teclado,Almacenamiento,6,393,301,Bogota,Pedro,2023-07-26,Cliente_409,872
+Monitor,Accesorios,8,272,256,Bogota,Pedro,2023-08-25,Cliente_410,1690
+Mouse,Tecnologia,9,514,466,Bogota,Maria,2023-03-11,Cliente_411,2233
+Memoria USB,Tecnologia,1,148,58,Cartagena,Juan,2023-06-08,Cliente_412,1976
+Teclado,Almacenamiento,5,606,491,Cartagena,Pedro,2023-06-17,Cliente_413,1503
+Monitor,Tecnologia,1,480,397,Medellin,Carlos,2023-05-18,Cliente_414,2995
+Tablet,Accesorios,6,478,444,Medellin,Maria,2023-12-09,Cliente_415,2740
+Laptop,Tecnologia,17,421,404,Cartagena,Ana,2023-12-20,Cliente_416,2975
+Webcam,Tecnologia,13,307,237,Bogota,Maria,2023-03-11,Cliente_417,1599
+Teclado,Almacenamiento,9,132,40,Medellin,Carlos,2023-12-04,Cliente_418,2279
+Memoria USB,Accesorios,11,317,288,Cartagena,Carlos,2023-02-03,Cliente_419,2255
+Laptop,Tecnologia,9,303,115,Cartagena,Maria,2023-02-21,Cliente_420,1021
+Mouse,Accesorios,5,603,485,Medellin,Carlos,2023-11-15,Cliente_421,2888
+Audifonos,Almacenamiento,12,347,209,Cali,Maria,2023-03-26,Cliente_422,150
+Monitor,Tecnologia,12,398,277,Cartagena,Carlos,2023-09-09,Cliente_423,2157
+Impresora,Almacenamiento,18,416,359,Cali,Juan,2023-01-01,Cliente_424,678
+Laptop,Accesorios,1,170,54,Bogota,Maria,2023-11-25,Cliente_425,2439
+Teclado,Tecnologia,17,273,160,Cartagena,Ana,2023-09-19,Cliente_426,1360
+Monitor,Almacenamiento,16,309,160,Cartagena,Maria,2023-04-26,Cliente_427,570
+Tablet,Tecnologia,1,538,385,Medellin,Carlos,2023-07-09,Cliente_428,1343
+Teclado,Accesorios,8,366,245,Barranquilla,Pedro,2023-05-18,Cliente_429,1319
+Teclado,Almacenamiento,19,663,474,Cartagena,Carlos,2023-10-26,Cliente_430,649
+Memoria USB,Almacenamiento,13,402,299,Bogota,Juan,2023-01-25,Cliente_431,1595
+Mouse,Almacenamiento,18,193,161,Bogota,Maria,2023-03-26,Cliente_432,2756
+Audifonos,Accesorios,16,265,148,Bogota,Pedro,2023-05-13,Cliente_433,777
+Monitor,Accesorios,13,152,62,Bogota,Ana,2023-01-23,Cliente_434,1662
+Audifonos,Tecnologia,5,590,495,Bogota,Maria,2023-07-17,Cliente_435,1998
+Laptop,Almacenamiento,9,258,158,Cali,Ana,2023-08-05,Cliente_436,675
+Audifonos,Accesorios,20,244,101,Barranquilla,Maria,2023-01-01,Cliente_437,778
+Audifonos,Tecnologia,5,618,460,Bogota,Juan,2023-03-05,Cliente_438,999
+Audifonos,Tecnologia,8,543,487,Medellin,Carlos,2023-03-17,Cliente_439,2561
+Tablet,Tecnologia,5,409,286,Medellin,Maria,2023-01-20,Cliente_440,1397
+Laptop,Almacenamiento,14,255,108,Barranquilla,Ana,2023-05-18,Cliente_441,2995
+Teclado,Almacenamiento,7,698,498,Cali,Juan,2023-03-12,Cliente_442,102
+Tablet,Accesorios,20,381,367,Medellin,Ana,2023-11-22,Cliente_443,2311
+Tablet,Accesorios,9,402,331,Cali,Pedro,2023-08-17,Cliente_444,2391
+Memoria USB,Almacenamiento,14,482,336,Medellin,Carlos,2023-12-02,Cliente_445,2913
+Disco SSD,Almacenamiento,8,420,344,Barranquilla,Ana,2023-10-16,Cliente_446,2725
+Monitor,Almacenamiento,8,253,191,Bogota,Ana,2023-01-24,Cliente_447,1610
+Mouse,Tecnologia,2,662,468,Bogota,Juan,2023-05-11,Cliente_448,2387
+Monitor,Accesorios,12,594,472,Bogota,Juan,2023-06-07,Cliente_449,2842
+Monitor,Accesorios,9,437,360,Barranquilla,Pedro,2023-11-15,Cliente_450,1040
+Audifonos,Tecnologia,20,279,178,Cali,Pedro,2023-08-13,Cliente_451,1148
+Mouse,Accesorios,17,61,31,Cartagena,Maria,2023-04-26,Cliente_452,756
+Audifonos,Accesorios,3,589,441,Cartagena,Maria,2023-10-11,Cliente_453,2056
+Memoria USB,Accesorios,9,677,498,Medellin,Carlos,2023-08-13,Cliente_454,2966
+Impresora,Accesorios,10,105,53,Barranquilla,Juan,2023-03-09,Cliente_455,2815
+Mouse,Accesorios,17,242,57,Cali,Carlos,2023-05-21,Cliente_456,1401
+Impresora,Accesorios,1,331,154,Cali,Maria,2023-10-05,Cliente_457,1176
+Monitor,Accesorios,2,327,246,Medellin,Maria,2023-01-13,Cliente_458,1755
+Memoria USB,Tecnologia,8,47,37,Medellin,Juan,2023-03-11,Cliente_459,1802
+Laptop,Accesorios,15,634,475,Barranquilla,Juan,2023-12-28,Cliente_460,2842
+Monitor,Accesorios,11,437,405,Bogota,Carlos,2023-07-27,Cliente_461,764
+Disco SSD,Accesorios,17,326,155,Medellin,Carlos,2023-06-15,Cliente_462,1700
+Teclado,Accesorios,8,557,435,Bogota,Pedro,2023-05-03,Cliente_463,216
+Tablet,Almacenamiento,17,409,255,Medellin,Ana,2023-03-09,Cliente_464,2407
+Laptop,Almacenamiento,8,553,435,Bogota,Maria,2023-10-21,Cliente_465,660
+Mouse,Tecnologia,13,478,328,Bogota,Carlos,2023-08-27,Cliente_466,1225
+Audifonos,Almacenamiento,14,444,282,Cartagena,Ana,2023-09-20,Cliente_467,2296
+Teclado,Almacenamiento,4,591,430,Cartagena,Juan,2023-12-20,Cliente_468,2805
+Mouse,Tecnologia,17,390,326,Barranquilla,Maria,2023-11-16,Cliente_469,132
+Teclado,Tecnologia,15,332,167,Cartagena,Ana,2023-09-22,Cliente_470,2562
+Disco SSD,Accesorios,13,146,27,Medellin,Carlos,2023-12-07,Cliente_471,1208
+Impresora,Accesorios,8,137,66,Barranquilla,Carlos,2023-05-14,Cliente_472,1931
+Disco SSD,Tecnologia,18,470,371,Medellin,Carlos,2023-07-14,Cliente_473,1888
+Mouse,Accesorios,16,486,366,Bogota,Juan,2023-06-06,Cliente_474,2298
+Disco SSD,Tecnologia,20,419,251,Cali,Juan,2023-07-04,Cliente_475,2269
+Teclado,Almacenamiento,20,46,36,Cali,Maria,2023-01-04,Cliente_476,512
+Audifonos,Almacenamiento,18,238,168,Barranquilla,Pedro,2023-03-25,Cliente_477,2539
+Teclado,Tecnologia,20,430,374,Medellin,Carlos,2023-02-22,Cliente_478,290
+Audifonos,Almacenamiento,18,331,207,Barranquilla,Ana,2023-02-14,Cliente_479,1291
+Tablet,Accesorios,1,222,172,Barranquilla,Ana,2023-10-25,Cliente_480,2077
+Impresora,Accesorios,3,453,340,Cali,Carlos,2023-04-03,Cliente_481,296
+Disco SSD,Accesorios,6,560,395,Bogota,Ana,2023-03-02,Cliente_482,1834
+Impresora,Accesorios,1,252,210,Cali,Pedro,2023-08-03,Cliente_483,578
+Mouse,Tecnologia,4,379,225,Cartagena,Pedro,2023-07-28,Cliente_484,487
+Monitor,Tecnologia,14,588,427,Cali,Juan,2023-10-21,Cliente_485,2971
+Audifonos,Accesorios,18,396,262,Cartagena,Pedro,2023-10-23,Cliente_486,1026
+Mouse,Tecnologia,17,535,423,Cartagena,Maria,2023-10-22,Cliente_487,1614
+Webcam,Accesorios,14,198,104,Barranquilla,Pedro,2023-04-14,Cliente_488,541
+Mouse,Tecnologia,9,416,247,Medellin,Maria,2023-10-05,Cliente_489,915
+Impresora,Almacenamiento,2,69,24,Cali,Maria,2023-05-21,Cliente_490,2123
+Monitor,Almacenamiento,1,399,324,Cali,Juan,2023-07-14,Cliente_491,363
+Audifonos,Almacenamiento,5,352,301,Cartagena,Ana,2023-02-13,Cliente_492,2060
+Memoria USB,Almacenamiento,20,394,237,Bogota,Maria,2023-07-28,Cliente_493,2755
+Monitor,Almacenamiento,12,379,231,Bogota,Maria,2023-06-03,Cliente_494,1062
+Laptop,Almacenamiento,16,544,476,Bogota,Maria,2023-01-16,Cliente_495,1273
+Tablet,Tecnologia,17,324,237,Barranquilla,Pedro,2023-08-02,Cliente_496,2709
+Laptop,Accesorios,7,290,212,Cali,Carlos,2023-08-28,Cliente_497,2577
+Impresora,Accesorios,16,468,424,Bogota,Juan,2023-11-13,Cliente_498,1046
+Webcam,Accesorios,11,632,487,Cartagena,Pedro,2023-10-05,Cliente_499,781
+Monitor,Tecnologia,7,485,356,Cali,Ana,2023-12-12,Cliente_500,823
+Mouse,Almacenamiento,15,106,57,Barranquilla,Ana,2023-02-27,Cliente_501,266
+Disco SSD,Tecnologia,12,501,486,Medellin,Ana,2023-02-22,Cliente_502,2532
+Memoria USB,Tecnologia,11,548,484,Cartagena,Maria,2023-11-27,Cliente_503,1491
+Tablet,Almacenamiento,18,485,470,Cali,Pedro,2023-08-22,Cliente_504,2802
+Impresora,Tecnologia,10,471,400,Medellin,Juan,2023-11-24,Cliente_505,1073
+Tablet,Tecnologia,8,467,404,Barranquilla,Carlos,2023-07-07,Cliente_506,1511
+Audifonos,Almacenamiento,20,254,68,Bogota,Juan,2023-05-11,Cliente_507,1523
+Audifonos,Almacenamiento,7,380,294,Barranquilla,Ana,2023-05-26,Cliente_508,2541
+Memoria USB,Almacenamiento,13,377,192,Medellin,Carlos,2023-01-14,Cliente_509,1765
+Laptop,Tecnologia,16,493,332,Barranquilla,Carlos,2023-03-05,Cliente_510,2148
+Tablet,Tecnologia,13,388,218,Medellin,Carlos,2023-08-06,Cliente_511,1431
+Disco SSD,Tecnologia,18,402,244,Cartagena,Carlos,2023-11-19,Cliente_512,709
+Laptop,Accesorios,19,271,108,Cartagena,Maria,2023-01-01,Cliente_513,2639
+Teclado,Tecnologia,3,564,474,Medellin,Ana,2023-05-21,Cliente_514,1876
+Laptop,Almacenamiento,16,237,199,Bogota,Carlos,2023-03-19,Cliente_515,1582
+Tablet,Accesorios,5,148,80,Medellin,Juan,2023-06-09,Cliente_516,1726
+Monitor,Tecnologia,2,346,254,Cali,Juan,2023-03-10,Cliente_517,2128
+Webcam,Accesorios,12,569,416,Medellin,Juan,2023-07-20,Cliente_518,2762
+Monitor,Tecnologia,12,430,257,Bogota,Pedro,2023-12-01,Cliente_519,498
+Impresora,Accesorios,7,659,492,Cali,Carlos,2023-12-22,Cliente_520,851
+Impresora,Almacenamiento,14,436,311,Cartagena,Carlos,2023-09-07,Cliente_521,2017
+Teclado,Tecnologia,2,148,131,Cartagena,Pedro,2023-04-11,Cliente_522,759
+Impresora,Almacenamiento,5,211,25,Medellin,Pedro,2023-12-25,Cliente_523,1696
+Teclado,Tecnologia,15,393,342,Medellin,Carlos,2023-01-06,Cliente_524,1219
+Monitor,Accesorios,12,60,31,Cartagena,Maria,2023-05-18,Cliente_525,1625
+Teclado,Tecnologia,17,430,393,Medellin,Carlos,2023-08-22,Cliente_526,1073
+Audifonos,Accesorios,11,144,47,Bogota,Ana,2023-10-11,Cliente_527,1013
+Laptop,Tecnologia,11,166,149,Medellin,Carlos,2023-12-22,Cliente_528,2933
+Laptop,Accesorios,19,159,128,Barranquilla,Carlos,2023-03-10,Cliente_529,1614
+Impresora,Almacenamiento,8,320,309,Cali,Pedro,2023-11-26,Cliente_530,1036
+Monitor,Almacenamiento,20,170,43,Bogota,Carlos,2023-05-11,Cliente_531,2890
+Impresora,Accesorios,19,390,284,Cali,Maria,2023-04-18,Cliente_532,1090
+Monitor,Accesorios,15,193,156,Barranquilla,Ana,2023-09-05,Cliente_533,1089
+Mouse,Tecnologia,7,259,189,Barranquilla,Maria,2023-12-13,Cliente_534,2339
+Tablet,Tecnologia,10,191,108,Bogota,Carlos,2023-04-20,Cliente_535,1167
+Monitor,Almacenamiento,19,294,262,Medellin,Ana,2023-12-12,Cliente_536,614
+Impresora,Tecnologia,12,643,463,Barranquilla,Juan,2023-09-03,Cliente_537,265
+Laptop,Tecnologia,8,246,128,Cali,Juan,2023-06-22,Cliente_538,283
+Tablet,Almacenamiento,20,83,71,Cali,Pedro,2023-10-22,Cliente_539,1177
+Monitor,Almacenamiento,9,624,485,Cali,Juan,2023-03-03,Cliente_540,649
+Webcam,Tecnologia,10,233,129,Cartagena,Pedro,2023-05-27,Cliente_541,285
+Disco SSD,Accesorios,15,501,436,Bogota,Ana,2023-10-28,Cliente_542,106
+Disco SSD,Tecnologia,13,522,336,Medellin,Carlos,2023-12-12,Cliente_543,1444
+Teclado,Tecnologia,11,642,456,Bogota,Carlos,2023-06-22,Cliente_544,2735
+Monitor,Almacenamiento,7,327,227,Cartagena,Carlos,2023-11-07,Cliente_545,706
+Teclado,Accesorios,16,351,304,Cali,Juan,2023-12-04,Cliente_546,426
+Webcam,Almacenamiento,7,431,287,Bogota,Pedro,2023-01-25,Cliente_547,2915
+Tablet,Tecnologia,14,536,369,Bogota,Ana,2023-10-11,Cliente_548,1360
+Monitor,Accesorios,18,531,400,Cali,Pedro,2023-02-18,Cliente_549,1121
+Disco SSD,Tecnologia,3,495,374,Bogota,Ana,2023-12-11,Cliente_550,651
+Disco SSD,Almacenamiento,9,273,155,Medellin,Ana,2023-04-08,Cliente_551,1920
+Webcam,Almacenamiento,3,355,309,Bogota,Pedro,2023-11-26,Cliente_552,2580
+Memoria USB,Accesorios,20,368,332,Bogota,Ana,2023-08-24,Cliente_553,2200
+Monitor,Tecnologia,3,118,74,Barranquilla,Juan,2023-09-05,Cliente_554,1421
+Monitor,Almacenamiento,12,481,283,Barranquilla,Juan,2023-04-18,Cliente_555,1188
+Disco SSD,Accesorios,7,443,368,Cartagena,Carlos,2023-01-14,Cliente_556,1156
+Teclado,Accesorios,4,190,27,Medellin,Pedro,2023-12-09,Cliente_557,293
+Webcam,Accesorios,3,68,31,Cartagena,Juan,2023-02-17,Cliente_558,2030
+Tablet,Tecnologia,15,316,206,Medellin,Pedro,2023-02-08,Cliente_559,395
+Tablet,Tecnologia,10,482,304,Medellin,Maria,2023-01-09,Cliente_560,1653
+Tablet,Tecnologia,4,517,477,Medellin,Pedro,2023-11-18,Cliente_561,789
+Monitor,Accesorios,13,505,319,Cartagena,Carlos,2023-04-04,Cliente_562,2535
+Impresora,Almacenamiento,18,527,389,Cali,Carlos,2023-01-04,Cliente_563,592
+Audifonos,Accesorios,12,303,209,Barranquilla,Maria,2023-12-18,Cliente_564,1628
+Audifonos,Almacenamiento,9,225,178,Cali,Juan,2023-11-28,Cliente_565,1541
+Memoria USB,Accesorios,1,527,482,Medellin,Pedro,2023-01-05,Cliente_566,1475
+Disco SSD,Accesorios,17,611,457,Medellin,Maria,2023-06-07,Cliente_567,2523
+Teclado,Accesorios,16,512,400,Cali,Carlos,2023-07-02,Cliente_568,2071
+Audifonos,Accesorios,19,510,349,Cali,Juan,2023-04-21,Cliente_569,1317
+Monitor,Accesorios,19,365,194,Medellin,Ana,2023-03-06,Cliente_570,2535
+Mouse,Accesorios,6,492,404,Barranquilla,Ana,2023-09-02,Cliente_571,1893
+Monitor,Accesorios,7,302,186,Cartagena,Ana,2023-04-18,Cliente_572,594
+Tablet,Accesorios,16,89,78,Medellin,Pedro,2023-01-23,Cliente_573,2802
+Teclado,Tecnologia,14,210,56,Medellin,Ana,2023-07-10,Cliente_574,2869
+Webcam,Almacenamiento,10,415,315,Cali,Maria,2023-01-10,Cliente_575,610
+Teclado,Almacenamiento,12,320,222,Cali,Pedro,2023-06-02,Cliente_576,2692
+Disco SSD,Tecnologia,14,343,321,Barranquilla,Ana,2023-03-04,Cliente_577,359
+Laptop,Tecnologia,16,207,21,Bogota,Ana,2023-08-17,Cliente_578,2028
+Impresora,Tecnologia,7,47,20,Barranquilla,Ana,2023-06-09,Cliente_579,1052
+Mouse,Accesorios,19,206,42,Medellin,Maria,2023-12-26,Cliente_580,1369
+Mouse,Accesorios,20,95,67,Cali,Ana,2023-03-24,Cliente_581,2615
+Mouse,Accesorios,15,411,237,Barranquilla,Maria,2023-09-06,Cliente_582,1327
+Laptop,Tecnologia,10,419,344,Cartagena,Maria,2023-07-09,Cliente_583,1446
+Memoria USB,Almacenamiento,11,234,75,Cartagena,Pedro,2023-03-18,Cliente_584,2755
+Impresora,Accesorios,7,209,118,Barranquilla,Pedro,2023-08-26,Cliente_585,1710
+Memoria USB,Tecnologia,19,215,147,Barranquilla,Juan,2023-10-13,Cliente_586,1272
+Tablet,Accesorios,8,230,35,Barranquilla,Juan,2023-07-27,Cliente_587,1590
+Audifonos,Accesorios,17,464,357,Barranquilla,Ana,2023-12-06,Cliente_588,1965
+Memoria USB,Accesorios,14,227,38,Cali,Ana,2023-12-26,Cliente_589,745
+Impresora,Almacenamiento,16,260,126,Cartagena,Juan,2023-12-26,Cliente_590,2620
+Tablet,Tecnologia,16,617,483,Bogota,Juan,2023-03-16,Cliente_591,381
+Laptop,Accesorios,2,293,235,Cali,Maria,2023-04-23,Cliente_592,2987
+Laptop,Tecnologia,10,532,409,Barranquilla,Carlos,2023-07-06,Cliente_593,845
+Memoria USB,Almacenamiento,15,474,422,Cali,Carlos,2023-02-14,Cliente_594,973
+Laptop,Almacenamiento,20,298,280,Cartagena,Maria,2023-05-07,Cliente_595,1751
+Memoria USB,Accesorios,16,578,378,Cartagena,Pedro,2023-08-14,Cliente_596,693
+Monitor,Almacenamiento,7,372,183,Medellin,Ana,2023-12-15,Cliente_597,2616
+Webcam,Almacenamiento,17,139,76,Bogota,Pedro,2023-02-25,Cliente_598,796
+Impresora,Accesorios,15,512,419,Barranquilla,Maria,2023-04-14,Cliente_599,276
+Disco SSD,Accesorios,14,444,405,Medellin,Ana,2023-10-21,Cliente_600,2182
+Mouse,Accesorios,4,454,439,Barranquilla,Maria,2023-02-11,Cliente_601,2519
+Mouse,Tecnologia,14,526,341,Cartagena,Juan,2023-11-25,Cliente_602,1287
+Memoria USB,Tecnologia,4,526,425,Medellin,Maria,2023-06-19,Cliente_603,1758
+Laptop,Almacenamiento,19,521,485,Medellin,Juan,2023-02-21,Cliente_604,2783
+Tablet,Almacenamiento,8,496,348,Cartagena,Maria,2023-04-25,Cliente_605,1289
+Monitor,Almacenamiento,11,519,483,Medellin,Carlos,2023-02-04,Cliente_606,361
+Laptop,Almacenamiento,13,208,75,Cali,Ana,2023-06-12,Cliente_607,2500
+Memoria USB,Tecnologia,17,497,338,Cali,Maria,2023-12-27,Cliente_608,711
+Monitor,Tecnologia,11,325,184,Bogota,Ana,2023-08-27,Cliente_609,345
+Disco SSD,Almacenamiento,16,403,259,Medellin,Pedro,2023-10-11,Cliente_610,568
+Disco SSD,Tecnologia,7,310,127,Bogota,Ana,2023-07-02,Cliente_611,133
+Teclado,Accesorios,12,275,182,Barranquilla,Ana,2023-06-03,Cliente_612,1370
+Mouse,Tecnologia,14,154,75,Medellin,Pedro,2023-09-09,Cliente_613,393
+Teclado,Almacenamiento,4,283,252,Medellin,Maria,2023-06-06,Cliente_614,2500
+Disco SSD,Accesorios,3,499,353,Cali,Carlos,2023-05-16,Cliente_615,2509
+Teclado,Tecnologia,4,620,487,Bogota,Juan,2023-11-14,Cliente_616,1869
+Monitor,Almacenamiento,10,486,394,Bogota,Maria,2023-11-01,Cliente_617,2244
+Disco SSD,Tecnologia,7,486,317,Cali,Pedro,2023-12-10,Cliente_618,2726
+Disco SSD,Almacenamiento,1,391,345,Cartagena,Carlos,2023-05-12,Cliente_619,1284
+Webcam,Almacenamiento,15,221,150,Barranquilla,Maria,2023-10-21,Cliente_620,2509
+Webcam,Almacenamiento,5,480,397,Barranquilla,Carlos,2023-02-06,Cliente_621,2901
+Tablet,Tecnologia,10,346,278,Bogota,Ana,2023-11-28,Cliente_622,700
+Memoria USB,Accesorios,2,278,127,Cartagena,Carlos,2023-10-07,Cliente_623,1782
+Laptop,Tecnologia,3,528,387,Bogota,Carlos,2023-11-17,Cliente_624,834
+Mouse,Accesorios,16,262,179,Bogota,Carlos,2023-02-24,Cliente_625,1892
+Memoria USB,Accesorios,4,389,313,Medellin,Maria,2023-02-28,Cliente_626,1822
+Laptop,Accesorios,7,293,107,Medellin,Maria,2023-04-24,Cliente_627,450
+Monitor,Almacenamiento,3,496,417,Cartagena,Maria,2023-02-01,Cliente_628,2225
+Audifonos,Tecnologia,12,380,291,Medellin,Juan,2023-12-20,Cliente_629,1954
+Disco SSD,Almacenamiento,1,562,419,Cali,Juan,2023-09-03,Cliente_630,287
+Tablet,Accesorios,7,363,199,Cali,Carlos,2023-06-19,Cliente_631,1272
+Tablet,Tecnologia,14,548,348,Cali,Maria,2023-10-02,Cliente_632,705
+Memoria USB,Almacenamiento,20,577,458,Cartagena,Pedro,2023-11-15,Cliente_633,2455
+Audifonos,Accesorios,12,494,454,Cartagena,Maria,2023-06-08,Cliente_634,1605
+Teclado,Accesorios,9,347,186,Cartagena,Carlos,2023-07-17,Cliente_635,2553
+Teclado,Accesorios,1,144,97,Cali,Pedro,2023-07-13,Cliente_636,1625
+Disco SSD,Tecnologia,10,264,229,Medellin,Ana,2023-06-24,Cliente_637,2226
+Tablet,Accesorios,15,414,265,Cartagena,Carlos,2023-11-14,Cliente_638,164
+Laptop,Accesorios,15,463,377,Barranquilla,Ana,2023-11-22,Cliente_639,2895
+Mouse,Accesorios,7,357,257,Cali,Carlos,2023-10-06,Cliente_640,2822
+Audifonos,Accesorios,4,207,92,Cali,Pedro,2023-05-27,Cliente_641,227
+Audifonos,Almacenamiento,16,56,42,Cali,Juan,2023-09-25,Cliente_642,1564
+Disco SSD,Almacenamiento,16,185,128,Cali,Ana,2023-06-16,Cliente_643,1347
+Audifonos,Accesorios,3,451,376,Barranquilla,Carlos,2023-04-28,Cliente_644,1262
+Monitor,Tecnologia,1,611,491,Barranquilla,Juan,2023-04-11,Cliente_645,2295
+Mouse,Tecnologia,16,324,306,Medellin,Pedro,2023-01-04,Cliente_646,1861
+Memoria USB,Accesorios,6,486,418,Cartagena,Juan,2023-10-20,Cliente_647,2547
+Disco SSD,Accesorios,2,266,192,Barranquilla,Juan,2023-08-18,Cliente_648,580
+Tablet,Almacenamiento,2,240,159,Medellin,Pedro,2023-03-08,Cliente_649,1299
+Disco SSD,Almacenamiento,5,674,477,Barranquilla,Maria,2023-09-21,Cliente_650,582
+Memoria USB,Tecnologia,18,421,405,Bogota,Pedro,2023-02-13,Cliente_651,2754
+Audifonos,Accesorios,1,503,388,Cali,Carlos,2023-02-15,Cliente_652,2780
+Audifonos,Accesorios,2,199,111,Bogota,Carlos,2023-04-19,Cliente_653,879
+Monitor,Almacenamiento,15,195,103,Cali,Ana,2023-05-20,Cliente_654,680
+Tablet,Accesorios,3,520,333,Cali,Maria,2023-08-21,Cliente_655,2300
+Laptop,Tecnologia,1,308,241,Medellin,Maria,2023-12-13,Cliente_656,2613
+Audifonos,Tecnologia,10,341,176,Cali,Pedro,2023-12-07,Cliente_657,2323
+Mouse,Accesorios,20,155,127,Medellin,Pedro,2023-10-24,Cliente_658,748
+Impresora,Almacenamiento,12,365,172,Bogota,Maria,2023-07-06,Cliente_659,458
+Audifonos,Almacenamiento,16,241,99,Barranquilla,Ana,2023-03-18,Cliente_660,2685
+Mouse,Accesorios,20,508,463,Medellin,Maria,2023-01-07,Cliente_661,300
+Impresora,Tecnologia,7,476,412,Cali,Ana,2023-03-22,Cliente_662,1632
+Audifonos,Tecnologia,6,631,469,Cartagena,Juan,2023-12-16,Cliente_663,566
+Mouse,Accesorios,17,222,69,Barranquilla,Juan,2023-03-18,Cliente_664,873
+Mouse,Accesorios,6,624,471,Barranquilla,Carlos,2023-01-16,Cliente_665,1712
+Impresora,Tecnologia,8,349,236,Cartagena,Pedro,2023-02-16,Cliente_666,174
+Memoria USB,Tecnologia,20,195,59,Cali,Carlos,2023-05-14,Cliente_667,1279
+Impresora,Almacenamiento,17,233,125,Cali,Carlos,2023-04-21,Cliente_668,2176
+Audifonos,Tecnologia,4,144,38,Barranquilla,Maria,2023-07-17,Cliente_669,444
+Memoria USB,Tecnologia,13,499,433,Medellin,Ana,2023-05-19,Cliente_670,2054
+Disco SSD,Tecnologia,16,368,248,Medellin,Juan,2023-03-04,Cliente_671,1837
+Impresora,Tecnologia,6,430,282,Bogota,Juan,2023-12-25,Cliente_672,664
+Impresora,Accesorios,14,355,249,Cali,Maria,2023-09-12,Cliente_673,1997
+Memoria USB,Tecnologia,16,66,51,Cali,Pedro,2023-08-14,Cliente_674,2550
+Memoria USB,Tecnologia,2,616,498,Medellin,Maria,2023-07-21,Cliente_675,2628
+Monitor,Tecnologia,10,337,207,Bogota,Pedro,2023-05-12,Cliente_676,1622
+Disco SSD,Accesorios,19,215,149,Cartagena,Ana,2023-10-03,Cliente_677,631
+Teclado,Almacenamiento,18,302,258,Bogota,Juan,2023-12-24,Cliente_678,1103
+Mouse,Almacenamiento,4,195,134,Bogota,Carlos,2023-06-22,Cliente_679,1579
+Tablet,Tecnologia,13,415,405,Medellin,Carlos,2023-06-14,Cliente_680,2477
+Audifonos,Tecnologia,11,103,24,Bogota,Ana,2023-04-24,Cliente_681,2260
+Memoria USB,Tecnologia,20,511,375,Barranquilla,Carlos,2023-10-26,Cliente_682,2059
+Memoria USB,Almacenamiento,10,144,24,Medellin,Carlos,2023-08-10,Cliente_683,2097
+Laptop,Almacenamiento,17,599,411,Bogota,Pedro,2023-08-08,Cliente_684,143
+Webcam,Almacenamiento,1,526,359,Cali,Carlos,2023-02-14,Cliente_685,1947
+Memoria USB,Tecnologia,10,230,169,Bogota,Maria,2023-04-07,Cliente_686,2582
+Audifonos,Almacenamiento,13,658,494,Cali,Carlos,2023-06-21,Cliente_687,220
+Audifonos,Accesorios,6,215,183,Cartagena,Carlos,2023-07-16,Cliente_688,938
+Monitor,Accesorios,20,588,497,Barranquilla,Juan,2023-04-18,Cliente_689,366
+Teclado,Tecnologia,5,383,372,Cartagena,Carlos,2023-07-16,Cliente_690,2167
+Mouse,Tecnologia,6,166,143,Medellin,Juan,2023-03-20,Cliente_691,1241
+Webcam,Accesorios,7,396,379,Cali,Carlos,2023-03-17,Cliente_692,934
+Monitor,Tecnologia,18,374,347,Barranquilla,Pedro,2023-01-26,Cliente_693,722
+Audifonos,Tecnologia,14,509,334,Bogota,Maria,2023-04-17,Cliente_694,1375
+Laptop,Almacenamiento,1,222,52,Cali,Ana,2023-11-21,Cliente_695,2455
+Laptop,Almacenamiento,12,542,427,Cartagena,Pedro,2023-03-21,Cliente_696,587
+Impresora,Almacenamiento,2,171,35,Medellin,Maria,2023-09-24,Cliente_697,298
+Impresora,Accesorios,6,442,304,Barranquilla,Maria,2023-03-01,Cliente_698,1989
+Teclado,Accesorios,3,205,73,Bogota,Pedro,2023-10-14,Cliente_699,1916
+Impresora,Tecnologia,9,397,303,Medellin,Carlos,2023-09-08,Cliente_700,569
+Teclado,Accesorios,7,296,168,Cartagena,Carlos,2023-12-28,Cliente_701,1085
+Laptop,Accesorios,16,201,128,Medellin,Pedro,2023-03-04,Cliente_702,2148
+Memoria USB,Tecnologia,15,537,372,Bogota,Juan,2023-05-03,Cliente_703,2747
+Tablet,Almacenamiento,4,120,62,Bogota,Maria,2023-10-20,Cliente_704,1758
+Disco SSD,Almacenamiento,3,406,265,Cartagena,Pedro,2023-08-01,Cliente_705,1742
+Memoria USB,Almacenamiento,4,456,258,Barranquilla,Juan,2023-09-09,Cliente_706,2361
+Tablet,Accesorios,4,395,220,Barranquilla,Carlos,2023-09-15,Cliente_707,400
+Teclado,Almacenamiento,13,146,86,Bogota,Maria,2023-06-04,Cliente_708,1521
+Impresora,Almacenamiento,15,520,430,Cartagena,Pedro,2023-03-27,Cliente_709,1241
+Laptop,Tecnologia,11,615,448,Medellin,Maria,2023-01-23,Cliente_710,616
+Teclado,Almacenamiento,17,420,256,Barranquilla,Pedro,2023-02-23,Cliente_711,261
+Webcam,Tecnologia,2,424,236,Bogota,Carlos,2023-02-02,Cliente_712,210
+Memoria USB,Almacenamiento,16,643,445,Cali,Pedro,2023-10-06,Cliente_713,2782
+Monitor,Almacenamiento,7,207,124,Medellin,Ana,2023-06-10,Cliente_714,1816
+Disco SSD,Almacenamiento,11,548,461,Cali,Carlos,2023-02-23,Cliente_715,2659
+Laptop,Tecnologia,19,459,342,Cartagena,Pedro,2023-09-10,Cliente_716,2596
+Impresora,Almacenamiento,15,502,458,Bogota,Ana,2023-08-13,Cliente_717,997
+Webcam,Accesorios,12,387,294,Cali,Juan,2023-02-16,Cliente_718,1153
+Webcam,Accesorios,7,333,227,Bogota,Ana,2023-09-18,Cliente_719,1024
+Webcam,Almacenamiento,9,229,43,Barranquilla,Carlos,2023-10-18,Cliente_720,1476
+Memoria USB,Accesorios,9,572,391,Bogota,Juan,2023-05-04,Cliente_721,1576
+Teclado,Tecnologia,11,134,78,Barranquilla,Ana,2023-01-22,Cliente_722,957
+Webcam,Almacenamiento,14,370,262,Cali,Juan,2023-09-01,Cliente_723,838
+Audifonos,Tecnologia,20,213,164,Cali,Maria,2023-11-17,Cliente_724,2715
+Disco SSD,Accesorios,10,587,431,Barranquilla,Carlos,2023-12-08,Cliente_725,1077
+Audifonos,Tecnologia,9,443,344,Barranquilla,Maria,2023-07-19,Cliente_726,1298
+Impresora,Almacenamiento,4,315,133,Barranquilla,Ana,2023-01-12,Cliente_727,2292
+Impresora,Accesorios,12,302,102,Barranquilla,Ana,2023-12-08,Cliente_728,2759
+Mouse,Tecnologia,8,164,74,Bogota,Juan,2023-11-25,Cliente_729,1499
+Disco SSD,Tecnologia,13,525,377,Cartagena,Ana,2023-03-24,Cliente_730,2715
+Memoria USB,Tecnologia,13,574,396,Bogota,Carlos,2023-05-21,Cliente_731,1405
+Disco SSD,Accesorios,8,228,73,Cali,Juan,2023-09-24,Cliente_732,2666
+Webcam,Accesorios,15,281,148,Bogota,Juan,2023-02-06,Cliente_733,1503
+Teclado,Accesorios,5,509,449,Medellin,Maria,2023-08-03,Cliente_734,1415
+Audifonos,Accesorios,12,69,23,Barranquilla,Maria,2023-06-17,Cliente_735,2361
+Tablet,Almacenamiento,1,501,309,Cali,Juan,2023-10-19,Cliente_736,1571
+Tablet,Accesorios,18,181,80,Cartagena,Juan,2023-10-27,Cliente_737,2846
+Tablet,Tecnologia,12,270,232,Cartagena,Juan,2023-02-07,Cliente_738,1250
+Mouse,Tecnologia,16,371,327,Cartagena,Juan,2023-08-17,Cliente_739,1122
+Mouse,Tecnologia,3,589,428,Cali,Ana,2023-03-16,Cliente_740,1003
+Monitor,Almacenamiento,7,259,79,Barranquilla,Maria,2023-01-07,Cliente_741,2672
+Laptop,Accesorios,6,574,457,Cartagena,Ana,2023-02-06,Cliente_742,1462
+Disco SSD,Almacenamiento,3,419,221,Cartagena,Pedro,2023-03-20,Cliente_743,1183
+Webcam,Tecnologia,5,425,236,Cartagena,Juan,2023-10-24,Cliente_744,2688
+Webcam,Tecnologia,8,557,423,Medellin,Carlos,2023-12-17,Cliente_745,963
+Mouse,Tecnologia,10,317,228,Barranquilla,Juan,2023-07-21,Cliente_746,1931
+Disco SSD,Accesorios,3,507,407,Medellin,Carlos,2023-07-17,Cliente_747,2384
+Monitor,Almacenamiento,13,320,212,Bogota,Ana,2023-03-10,Cliente_748,1221
+Audifonos,Almacenamiento,18,162,117,Barranquilla,Juan,2023-05-19,Cliente_749,2964
+Tablet,Almacenamiento,6,307,245,Cali,Maria,2023-11-12,Cliente_750,920
+Webcam,Accesorios,11,391,370,Cali,Ana,2023-10-10,Cliente_751,1305
+Tablet,Accesorios,10,451,319,Bogota,Pedro,2023-07-26,Cliente_752,1648
+Memoria USB,Almacenamiento,14,142,64,Barranquilla,Pedro,2023-02-24,Cliente_753,2673
+Laptop,Almacenamiento,4,292,209,Bogota,Maria,2023-04-08,Cliente_754,760
+Tablet,Almacenamiento,5,175,140,Barranquilla,Juan,2023-04-09,Cliente_755,2677
+Mouse,Accesorios,17,68,43,Medellin,Juan,2023-01-15,Cliente_756,2675
+Impresora,Almacenamiento,4,322,242,Cartagena,Maria,2023-01-01,Cliente_757,1109
+Memoria USB,Almacenamiento,18,232,33,Cartagena,Ana,2023-09-25,Cliente_758,2354
+Laptop,Almacenamiento,15,248,68,Barranquilla,Carlos,2023-02-07,Cliente_759,1193
+Disco SSD,Accesorios,14,341,319,Cali,Maria,2023-01-13,Cliente_760,2204
+Tablet,Almacenamiento,6,216,126,Medellin,Pedro,2023-04-28,Cliente_761,2810
+Teclado,Almacenamiento,14,500,315,Bogota,Juan,2023-11-10,Cliente_762,2475
+Teclado,Almacenamiento,20,256,58,Medellin,Pedro,2023-12-20,Cliente_763,1283
+Memoria USB,Tecnologia,14,94,65,Barranquilla,Carlos,2023-09-24,Cliente_764,318
+Memoria USB,Tecnologia,17,354,179,Cartagena,Pedro,2023-12-11,Cliente_765,1726
+Memoria USB,Almacenamiento,15,232,59,Medellin,Juan,2023-04-09,Cliente_766,164
+Impresora,Accesorios,19,76,56,Medellin,Ana,2023-10-05,Cliente_767,1759
+Tablet,Tecnologia,6,415,306,Cartagena,Maria,2023-03-01,Cliente_768,1452
+Audifonos,Tecnologia,19,169,141,Barranquilla,Carlos,2023-10-16,Cliente_769,2873
+Mouse,Accesorios,7,358,251,Medellin,Maria,2023-06-23,Cliente_770,1770
+Monitor,Accesorios,3,225,185,Bogota,Juan,2023-12-28,Cliente_771,939
+Laptop,Almacenamiento,4,350,193,Medellin,Juan,2023-02-17,Cliente_772,867
+Laptop,Accesorios,2,151,137,Cartagena,Maria,2023-04-06,Cliente_773,2534
+Impresora,Almacenamiento,3,530,386,Barranquilla,Maria,2023-08-15,Cliente_774,2642
+Monitor,Tecnologia,4,256,63,Medellin,Carlos,2023-08-20,Cliente_775,2681
+Laptop,Tecnologia,13,132,60,Cali,Maria,2023-10-09,Cliente_776,2612
+Memoria USB,Accesorios,17,597,404,Cali,Ana,2023-03-16,Cliente_777,1942
+Tablet,Accesorios,18,383,195,Cartagena,Pedro,2023-12-15,Cliente_778,2113
+Impresora,Almacenamiento,18,474,437,Cartagena,Carlos,2023-01-28,Cliente_779,1875
+Disco SSD,Accesorios,18,320,192,Medellin,Maria,2023-11-11,Cliente_780,217
+Disco SSD,Tecnologia,12,303,283,Cartagena,Maria,2023-01-18,Cliente_781,2927
+Audifonos,Tecnologia,7,210,119,Barranquilla,Pedro,2023-07-23,Cliente_782,1902
+Laptop,Tecnologia,5,168,79,Barranquilla,Carlos,2023-07-25,Cliente_783,2459
+Impresora,Almacenamiento,11,469,279,Medellin,Ana,2023-07-12,Cliente_784,119
+Webcam,Almacenamiento,5,254,104,Cali,Pedro,2023-11-22,Cliente_785,342
+Impresora,Almacenamiento,14,221,65,Cali,Pedro,2023-02-16,Cliente_786,474
+Laptop,Almacenamiento,5,160,21,Cali,Carlos,2023-11-04,Cliente_787,2277
+Audifonos,Almacenamiento,5,470,413,Medellin,Maria,2023-12-17,Cliente_788,1570
+Impresora,Almacenamiento,3,69,59,Barranquilla,Ana,2023-07-14,Cliente_789,1687
+Memoria USB,Tecnologia,5,142,25,Medellin,Maria,2023-03-27,Cliente_790,1454
+Monitor,Almacenamiento,2,262,104,Bogota,Pedro,2023-01-25,Cliente_791,1847
+Tablet,Tecnologia,18,556,482,Bogota,Juan,2023-10-23,Cliente_792,2311
+Laptop,Almacenamiento,5,632,461,Bogota,Carlos,2023-01-22,Cliente_793,1531
+Disco SSD,Tecnologia,10,410,291,Bogota,Carlos,2023-08-26,Cliente_794,1183
+Audifonos,Accesorios,9,594,483,Barranquilla,Juan,2023-07-24,Cliente_795,1068
+Teclado,Almacenamiento,13,557,469,Medellin,Pedro,2023-02-09,Cliente_796,929
+Memoria USB,Accesorios,7,340,165,Bogota,Maria,2023-06-10,Cliente_797,804
+Webcam,Almacenamiento,8,174,52,Cartagena,Pedro,2023-05-21,Cliente_798,1126
+Laptop,Accesorios,7,389,215,Cali,Pedro,2023-05-17,Cliente_799,1416
+Laptop,Almacenamiento,14,262,77,Bogota,Carlos,2023-06-25,Cliente_800,1074
+Webcam,Almacenamiento,8,386,263,Medellin,Ana,2023-03-02,Cliente_801,677
+Laptop,Tecnologia,2,172,37,Cali,Ana,2023-08-25,Cliente_802,1673
+Impresora,Almacenamiento,14,399,372,Barranquilla,Pedro,2023-04-24,Cliente_803,1605
+Impresora,Almacenamiento,11,275,91,Barranquilla,Pedro,2023-10-10,Cliente_804,1373
+Webcam,Accesorios,2,232,125,Medellin,Carlos,2023-06-14,Cliente_805,1125
+Monitor,Almacenamiento,13,577,475,Cartagena,Pedro,2023-11-04,Cliente_806,1889
+Disco SSD,Tecnologia,19,431,324,Barranquilla,Carlos,2023-12-06,Cliente_807,2845
+Memoria USB,Accesorios,1,174,117,Medellin,Juan,2023-03-26,Cliente_808,519
+Teclado,Accesorios,17,512,401,Cali,Juan,2023-08-21,Cliente_809,659
+Disco SSD,Almacenamiento,2,560,436,Cali,Juan,2023-11-23,Cliente_810,2359
+Impresora,Accesorios,18,422,345,Barranquilla,Juan,2023-09-19,Cliente_811,1910
+Mouse,Tecnologia,11,300,266,Cartagena,Ana,2023-02-08,Cliente_812,2941
+Tablet,Accesorios,11,541,479,Medellin,Maria,2023-12-01,Cliente_813,2806
+Memoria USB,Almacenamiento,13,470,398,Cartagena,Ana,2023-08-22,Cliente_814,2137
+Tablet,Almacenamiento,7,501,374,Bogota,Pedro,2023-05-23,Cliente_815,1000
+Monitor,Tecnologia,18,233,158,Cartagena,Carlos,2023-01-05,Cliente_816,562
+Memoria USB,Tecnologia,4,429,244,Bogota,Carlos,2023-04-23,Cliente_817,1742
+Impresora,Tecnologia,14,442,293,Medellin,Ana,2023-01-15,Cliente_818,2831
+Memoria USB,Almacenamiento,8,206,121,Cartagena,Maria,2023-07-24,Cliente_819,1573
+Tablet,Almacenamiento,20,339,269,Bogota,Ana,2023-09-11,Cliente_820,171
+Monitor,Accesorios,6,468,297,Cali,Ana,2023-09-06,Cliente_821,1858
+Disco SSD,Tecnologia,13,328,274,Cali,Juan,2023-05-01,Cliente_822,1021
+Tablet,Almacenamiento,3,464,373,Medellin,Ana,2023-06-04,Cliente_823,1083
+Disco SSD,Accesorios,1,560,479,Barranquilla,Pedro,2023-11-28,Cliente_824,667
+Mouse,Accesorios,12,378,253,Cali,Juan,2023-04-15,Cliente_825,1334
+Tablet,Accesorios,5,453,398,Cali,Carlos,2023-08-22,Cliente_826,1347
+Impresora,Tecnologia,9,486,296,Cali,Maria,2023-11-11,Cliente_827,1751
+Memoria USB,Almacenamiento,17,449,386,Medellin,Pedro,2023-10-15,Cliente_828,2636
+Webcam,Tecnologia,1,532,499,Barranquilla,Carlos,2023-02-05,Cliente_829,2955
+Teclado,Accesorios,10,524,414,Cartagena,Carlos,2023-10-26,Cliente_830,2452
+Mouse,Tecnologia,12,176,51,Barranquilla,Carlos,2023-10-13,Cliente_831,1007
+Disco SSD,Almacenamiento,3,433,332,Cartagena,Maria,2023-06-28,Cliente_832,1544
+Tablet,Tecnologia,2,129,101,Medellin,Maria,2023-07-05,Cliente_833,243
+Audifonos,Almacenamiento,4,541,354,Cartagena,Juan,2023-10-26,Cliente_834,2624
+Teclado,Tecnologia,3,158,38,Cali,Pedro,2023-03-16,Cliente_835,566
+Tablet,Accesorios,20,292,245,Bogota,Pedro,2023-05-22,Cliente_836,2417
+Disco SSD,Tecnologia,4,422,228,Cali,Pedro,2023-04-07,Cliente_837,1766
+Monitor,Accesorios,20,181,130,Barranquilla,Ana,2023-06-22,Cliente_838,2660
+Laptop,Accesorios,11,153,86,Medellin,Juan,2023-01-14,Cliente_839,2763
+Laptop,Accesorios,18,387,353,Cartagena,Pedro,2023-09-12,Cliente_840,2953
+Memoria USB,Accesorios,6,271,106,Bogota,Carlos,2023-08-26,Cliente_841,899
+Memoria USB,Accesorios,18,453,333,Cartagena,Pedro,2023-11-24,Cliente_842,2867
+Webcam,Accesorios,1,398,287,Barranquilla,Carlos,2023-10-19,Cliente_843,2985
+Mouse,Accesorios,14,233,131,Cartagena,Pedro,2023-10-22,Cliente_844,2471
+Tablet,Tecnologia,15,544,365,Bogota,Juan,2023-06-09,Cliente_845,2468
+Mouse,Tecnologia,5,342,316,Cali,Pedro,2023-05-07,Cliente_846,1278
+Disco SSD,Tecnologia,7,531,418,Bogota,Ana,2023-04-20,Cliente_847,2378
+Mouse,Accesorios,20,506,488,Medellin,Maria,2023-07-14,Cliente_848,958
+Memoria USB,Accesorios,16,55,34,Cartagena,Juan,2023-12-19,Cliente_849,1782
+Teclado,Tecnologia,5,566,379,Cartagena,Carlos,2023-12-18,Cliente_850,2205
+Memoria USB,Almacenamiento,11,204,104,Cali,Ana,2023-02-07,Cliente_851,2775
+Audifonos,Tecnologia,1,320,230,Bogota,Carlos,2023-05-23,Cliente_852,2863
+Memoria USB,Almacenamiento,18,392,236,Cartagena,Carlos,2023-03-08,Cliente_853,2444
+Memoria USB,Tecnologia,4,247,129,Cartagena,Pedro,2023-02-05,Cliente_854,727
+Impresora,Accesorios,16,633,499,Cali,Ana,2023-06-05,Cliente_855,2968
+Monitor,Almacenamiento,18,555,388,Barranquilla,Maria,2023-02-24,Cliente_856,1547
+Teclado,Tecnologia,2,501,475,Barranquilla,Carlos,2023-05-04,Cliente_857,716
+Tablet,Accesorios,9,288,133,Bogota,Maria,2023-06-05,Cliente_858,2509
+Tablet,Almacenamiento,6,127,88,Cartagena,Juan,2023-07-25,Cliente_859,439
+Webcam,Almacenamiento,5,59,42,Medellin,Pedro,2023-04-05,Cliente_860,521
+Webcam,Tecnologia,4,354,330,Cartagena,Juan,2023-05-21,Cliente_861,1749
+Monitor,Accesorios,20,271,74,Bogota,Maria,2023-02-11,Cliente_862,2502
+Memoria USB,Almacenamiento,20,269,182,Cali,Pedro,2023-07-05,Cliente_863,429
+Teclado,Almacenamiento,18,463,372,Medellin,Maria,2023-04-26,Cliente_864,343
+Monitor,Almacenamiento,20,451,416,Cali,Juan,2023-06-21,Cliente_865,1187
+Webcam,Almacenamiento,7,372,228,Cartagena,Pedro,2023-03-10,Cliente_866,1123
+Disco SSD,Tecnologia,18,483,284,Barranquilla,Maria,2023-11-03,Cliente_867,716
+Disco SSD,Almacenamiento,6,190,25,Bogota,Maria,2023-08-16,Cliente_868,2070
+Webcam,Accesorios,1,243,127,Barranquilla,Ana,2023-06-06,Cliente_869,977
+Memoria USB,Accesorios,8,218,46,Bogota,Ana,2023-07-23,Cliente_870,506
+Audifonos,Tecnologia,3,96,31,Bogota,Maria,2023-07-08,Cliente_871,707
+Impresora,Tecnologia,8,588,388,Cali,Ana,2023-10-23,Cliente_872,1679
+Laptop,Accesorios,3,126,31,Cartagena,Pedro,2023-12-08,Cliente_873,554
+Disco SSD,Almacenamiento,15,140,93,Bogota,Maria,2023-12-03,Cliente_874,1710
+Memoria USB,Accesorios,4,302,227,Barranquilla,Maria,2023-07-01,Cliente_875,1219
+Memoria USB,Tecnologia,10,413,261,Bogota,Pedro,2023-09-10,Cliente_876,1535
+Audifonos,Tecnologia,18,485,378,Bogota,Maria,2023-09-23,Cliente_877,741
+Tablet,Almacenamiento,19,298,191,Cali,Pedro,2023-09-25,Cliente_878,2912
+Impresora,Almacenamiento,9,439,372,Bogota,Pedro,2023-05-10,Cliente_879,2311
+Webcam,Almacenamiento,3,253,127,Bogota,Ana,2023-06-06,Cliente_880,1575
+Mouse,Tecnologia,11,471,308,Medellin,Ana,2023-01-01,Cliente_881,1570
+Webcam,Accesorios,11,112,52,Cartagena,Pedro,2023-10-27,Cliente_882,682
+Teclado,Almacenamiento,4,435,238,Cali,Ana,2023-11-19,Cliente_883,473
+Webcam,Tecnologia,10,241,93,Cali,Pedro,2023-04-23,Cliente_884,710
+Monitor,Accesorios,15,356,260,Cartagena,Pedro,2023-04-07,Cliente_885,1501
+Audifonos,Tecnologia,10,318,249,Cali,Juan,2023-05-12,Cliente_886,1979
+Impresora,Tecnologia,13,254,215,Cali,Carlos,2023-12-11,Cliente_887,1185
+Audifonos,Accesorios,7,131,105,Barranquilla,Maria,2023-04-11,Cliente_888,618
+Monitor,Tecnologia,9,334,228,Medellin,Maria,2023-02-21,Cliente_889,357
+Audifonos,Tecnologia,17,252,177,Barranquilla,Carlos,2023-01-12,Cliente_890,2390
+Mouse,Accesorios,14,513,499,Barranquilla,Carlos,2023-01-13,Cliente_891,1703
+Tablet,Accesorios,8,221,88,Cali,Maria,2023-05-08,Cliente_892,170
+Monitor,Accesorios,15,423,281,Bogota,Ana,2023-06-18,Cliente_893,183
+Mouse,Tecnologia,2,255,240,Bogota,Juan,2023-01-25,Cliente_894,1914
+Mouse,Accesorios,3,110,73,Bogota,Maria,2023-03-15,Cliente_895,2282
+Impresora,Accesorios,18,430,347,Barranquilla,Carlos,2023-03-18,Cliente_896,573
+Audifonos,Tecnologia,14,353,227,Medellin,Pedro,2023-02-05,Cliente_897,2840
+Mouse,Tecnologia,6,185,42,Bogota,Maria,2023-07-02,Cliente_898,420
+Memoria USB,Tecnologia,1,494,304,Cali,Juan,2023-05-28,Cliente_899,101
+Mouse,Almacenamiento,9,207,37,Medellin,Juan,2023-07-10,Cliente_900,1729
+Memoria USB,Accesorios,15,253,220,Cartagena,Juan,2023-01-25,Cliente_901,599
+Impresora,Accesorios,19,650,459,Bogota,Carlos,2023-02-24,Cliente_902,2786
+Tablet,Tecnologia,8,535,469,Cartagena,Maria,2023-02-28,Cliente_903,458
+Audifonos,Accesorios,19,316,289,Medellin,Maria,2023-09-08,Cliente_904,2203
+Webcam,Almacenamiento,8,275,216,Barranquilla,Ana,2023-04-06,Cliente_905,2689
+Webcam,Tecnologia,6,228,35,Cali,Maria,2023-07-09,Cliente_906,876
+Disco SSD,Tecnologia,9,509,440,Bogota,Pedro,2023-08-21,Cliente_907,1729
+Tablet,Almacenamiento,2,500,412,Medellin,Pedro,2023-09-12,Cliente_908,1412
+Disco SSD,Almacenamiento,19,426,286,Bogota,Ana,2023-08-08,Cliente_909,804
+Tablet,Tecnologia,3,356,305,Bogota,Pedro,2023-07-02,Cliente_910,1257
+Teclado,Tecnologia,4,527,351,Bogota,Pedro,2023-05-14,Cliente_911,2144
+Webcam,Tecnologia,10,186,150,Cartagena,Ana,2023-05-21,Cliente_912,118
+Impresora,Accesorios,7,304,282,Cali,Juan,2023-12-19,Cliente_913,1300
+Audifonos,Almacenamiento,13,176,164,Medellin,Juan,2023-02-27,Cliente_914,1984
+Webcam,Almacenamiento,5,399,363,Medellin,Juan,2023-09-25,Cliente_915,896
+Audifonos,Almacenamiento,15,298,275,Cartagena,Pedro,2023-02-22,Cliente_916,1472
+Teclado,Almacenamiento,18,373,280,Bogota,Carlos,2023-08-06,Cliente_917,963
+Disco SSD,Accesorios,12,419,367,Cali,Juan,2023-04-02,Cliente_918,1822
+Teclado,Accesorios,14,417,290,Cali,Maria,2023-04-16,Cliente_919,2503
+Disco SSD,Tecnologia,8,172,158,Medellin,Pedro,2023-03-13,Cliente_920,1701
+Monitor,Tecnologia,12,221,63,Barranquilla,Carlos,2023-06-05,Cliente_921,2328
+Memoria USB,Accesorios,10,353,317,Cartagena,Carlos,2023-10-17,Cliente_922,1514
+Disco SSD,Accesorios,5,177,95,Bogota,Pedro,2023-06-22,Cliente_923,2672
+Mouse,Tecnologia,8,185,165,Barranquilla,Juan,2023-02-12,Cliente_924,397
+Webcam,Accesorios,4,165,46,Barranquilla,Carlos,2023-11-14,Cliente_925,1978
+Teclado,Almacenamiento,3,174,53,Cali,Carlos,2023-07-25,Cliente_926,547
+Laptop,Tecnologia,13,639,475,Bogota,Pedro,2023-10-04,Cliente_927,462
+Memoria USB,Tecnologia,15,426,284,Bogota,Juan,2023-11-07,Cliente_928,2477
+Impresora,Accesorios,15,400,223,Barranquilla,Ana,2023-12-04,Cliente_929,2258
+Teclado,Almacenamiento,9,501,371,Medellin,Ana,2023-02-04,Cliente_930,789
+Impresora,Tecnologia,9,129,119,Cartagena,Carlos,2023-03-21,Cliente_931,356
+Teclado,Accesorios,15,191,140,Medellin,Juan,2023-03-14,Cliente_932,1332
+Laptop,Tecnologia,6,618,418,Cartagena,Juan,2023-03-01,Cliente_933,2950
+Mouse,Tecnologia,18,278,170,Medellin,Maria,2023-10-12,Cliente_934,516
+Memoria USB,Tecnologia,8,241,60,Bogota,Maria,2023-01-01,Cliente_935,1708
+Mouse,Tecnologia,9,340,212,Barranquilla,Juan,2023-03-08,Cliente_936,502
+Laptop,Tecnologia,13,438,280,Cali,Ana,2023-03-03,Cliente_937,599
+Disco SSD,Tecnologia,17,331,207,Cartagena,Ana,2023-11-22,Cliente_938,2113
+Laptop,Almacenamiento,17,391,275,Barranquilla,Ana,2023-12-11,Cliente_939,2782
+Monitor,Tecnologia,12,150,51,Cali,Juan,2023-11-11,Cliente_940,909
+Tablet,Tecnologia,15,564,425,Barranquilla,Carlos,2023-06-12,Cliente_941,870
+Teclado,Almacenamiento,18,181,141,Medellin,Carlos,2023-03-15,Cliente_942,1706
+Tablet,Tecnologia,15,394,342,Cartagena,Ana,2023-10-22,Cliente_943,748
+Impresora,Accesorios,11,478,282,Barranquilla,Pedro,2023-04-04,Cliente_944,2112
+Disco SSD,Almacenamiento,2,126,110,Bogota,Maria,2023-10-06,Cliente_945,1873
+Teclado,Tecnologia,6,252,69,Cartagena,Maria,2023-06-13,Cliente_946,2209
+Laptop,Tecnologia,19,546,419,Barranquilla,Ana,2023-07-03,Cliente_947,2698
+Laptop,Accesorios,10,307,227,Cartagena,Maria,2023-10-21,Cliente_948,157
+Laptop,Accesorios,13,288,209,Medellin,Pedro,2023-03-22,Cliente_949,1122
+Memoria USB,Accesorios,6,377,357,Cartagena,Juan,2023-01-08,Cliente_950,1224
+Webcam,Almacenamiento,20,296,198,Cali,Maria,2023-10-21,Cliente_951,1091
+Impresora,Almacenamiento,15,392,215,Cartagena,Juan,2023-12-04,Cliente_952,1367
+Impresora,Accesorios,18,366,300,Medellin,Carlos,2023-10-03,Cliente_953,2611
+Audifonos,Almacenamiento,11,131,56,Bogota,Juan,2023-12-05,Cliente_954,1613
+Disco SSD,Accesorios,14,285,239,Medellin,Ana,2023-07-10,Cliente_955,618
+Disco SSD,Almacenamiento,16,652,475,Cartagena,Maria,2023-01-02,Cliente_956,1746
+Mouse,Almacenamiento,7,361,268,Barranquilla,Juan,2023-03-10,Cliente_957,574
+Monitor,Accesorios,1,547,430,Bogota,Ana,2023-10-18,Cliente_958,2792
+Disco SSD,Almacenamiento,20,651,454,Barranquilla,Juan,2023-11-24,Cliente_959,1785
+Audifonos,Tecnologia,3,516,415,Barranquilla,Ana,2023-06-18,Cliente_960,390
+Mouse,Tecnologia,15,406,360,Medellin,Maria,2023-07-04,Cliente_961,2949
+Laptop,Almacenamiento,7,529,344,Medellin,Ana,2023-02-28,Cliente_962,2311
+Laptop,Tecnologia,8,618,457,Cartagena,Pedro,2023-11-23,Cliente_963,964
+Tablet,Accesorios,7,105,78,Barranquilla,Pedro,2023-07-28,Cliente_964,1829
+Webcam,Almacenamiento,19,389,346,Barranquilla,Juan,2023-07-17,Cliente_965,2198
+Laptop,Accesorios,1,601,432,Medellin,Pedro,2023-04-15,Cliente_966,1849
+Audifonos,Almacenamiento,15,356,243,Cali,Maria,2023-08-17,Cliente_967,287
+Mouse,Tecnologia,13,460,450,Cali,Carlos,2023-11-14,Cliente_968,1276
+Mouse,Almacenamiento,15,511,480,Bogota,Maria,2023-07-11,Cliente_969,1350
+Audifonos,Tecnologia,7,444,317,Barranquilla,Carlos,2023-06-08,Cliente_970,1110
+Laptop,Almacenamiento,18,423,330,Cali,Maria,2023-07-28,Cliente_971,1318
+Mouse,Almacenamiento,15,534,335,Cartagena,Maria,2023-03-17,Cliente_972,1153
+Monitor,Tecnologia,13,459,377,Bogota,Ana,2023-08-18,Cliente_973,2492
+Mouse,Accesorios,18,389,224,Cali,Juan,2023-04-26,Cliente_974,306
+Audifonos,Almacenamiento,16,393,271,Medellin,Pedro,2023-11-13,Cliente_975,1655
+Teclado,Tecnologia,15,194,176,Cali,Carlos,2023-10-07,Cliente_976,767
+Webcam,Accesorios,11,431,245,Bogota,Carlos,2023-01-24,Cliente_977,2687
+Mouse,Tecnologia,14,592,436,Cartagena,Maria,2023-11-25,Cliente_978,207
+Disco SSD,Almacenamiento,6,355,180,Cartagena,Carlos,2023-06-03,Cliente_979,688
+Laptop,Almacenamiento,1,262,64,Medellin,Carlos,2023-02-26,Cliente_980,1462
+Mouse,Accesorios,11,111,45,Cartagena,Maria,2023-11-27,Cliente_981,1830
+Laptop,Almacenamiento,12,367,294,Bogota,Ana,2023-11-26,Cliente_982,445
+Impresora,Accesorios,20,382,291,Cartagena,Maria,2023-02-15,Cliente_983,2172
+Memoria USB,Accesorios,15,172,84,Bogota,Carlos,2023-09-15,Cliente_984,1049
+Laptop,Accesorios,15,500,431,Barranquilla,Pedro,2023-07-25,Cliente_985,2004
+Disco SSD,Accesorios,4,515,423,Barranquilla,Carlos,2023-10-20,Cliente_986,2166
+Webcam,Almacenamiento,7,656,488,Cartagena,Carlos,2023-02-14,Cliente_987,596
+Monitor,Accesorios,10,273,157,Medellin,Pedro,2023-09-16,Cliente_988,2526
+Monitor,Almacenamiento,2,258,124,Barranquilla,Pedro,2023-06-10,Cliente_989,237
+Mouse,Accesorios,3,424,375,Cali,Pedro,2023-06-01,Cliente_990,2325
+Monitor,Accesorios,6,150,138,Medellin,Maria,2023-02-18,Cliente_991,1576
+Webcam,Accesorios,13,509,496,Barranquilla,Maria,2023-08-15,Cliente_992,2289
+Teclado,Tecnologia,14,240,223,Cartagena,Pedro,2023-01-10,Cliente_993,810
+Monitor,Almacenamiento,12,464,310,Cartagena,Ana,2023-05-02,Cliente_994,735
+Monitor,Tecnologia,14,338,233,Bogota,Maria,2023-10-15,Cliente_995,1806
+Tablet,Accesorios,13,567,391,Cali,Maria,2023-08-08,Cliente_996,2861
+Webcam,Tecnologia,20,341,235,Cartagena,Pedro,2023-11-27,Cliente_997,2670
+Teclado,Accesorios,13,373,242,Cartagena,Ana,2023-11-07,Cliente_998,2595
+Disco SSD,Tecnologia,15,448,392,Bogota,Carlos,2023-08-21,Cliente_999,2327
+Webcam,Accesorios,5,384,346,Cali,Pedro,2023-06-13,Cliente_1000,753
